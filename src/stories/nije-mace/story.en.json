@@ -1,0 +1,2582 @@
+{
+  "meta": {
+    "title": "Not a Kitten",
+    "subtitle": "An interactive science fiction story",
+    "description": [
+      "In the mountain village of Three Benches, on a planet where every animal arrived with the settlers, everyone knows that an animal that is not in the Book does not exist.",
+      "You mend roofs and fences, and since last year you have lived in your grandmother’s house. One spring morning, after rain, you find a wet kitten in a ditch and carry it home to dry.",
+      "Around you are a neighbor with hens, a postman who never tells anybody anything, a boy with a pencil and a council head who loves rules. The kitten grows, and the year goes on."
+    ],
+    "axes": [
+      {
+        "id": "a",
+        "name": "tell: send the true page to the Museum"
+      },
+      {
+        "id": "b",
+        "name": "keep: Crumb stays, with one small shared lie"
+      },
+      {
+        "id": "c",
+        "name": "let go: walk with Crumb toward the other purr"
+      }
+    ]
+  },
+  "ui": {
+    "next": "Next",
+    "finish": "To the end",
+    "swipe": "or swipe left",
+    "start": {
+      "intro": [
+        "Three Benches is a village with two benches, high in the mountains. The rain has just stopped, you are carrying a board for a neighbor’s fence, and someone is squeaking in the ditch by the road."
+      ],
+      "begin": "Begin",
+      "continue": "Continue reading",
+      "tip": "Each paragraph is one page. Move on with the button, the space bar or the → arrow, and pick options by clicking or with keys 1–9. The story saves itself. Allow about 20 minutes.",
+      "genders": {
+        "m": "Masculine",
+        "f": "Feminine"
+      },
+      "note": "Your progress is saved only in your browser.",
+      "nameLabel": "What is your name? (you can leave it empty)",
+      "namePlaceholder": "Your name",
+      "genderLabel": "The form used when writing about you:",
+      "hintFound": "Name recognized. You can change the form.",
+      "hintUnknown": "I don’t recognize that name. Pick the form we should use when writing about you.",
+      "hintNeed": "Pick a form so we can begin.",
+      "chosen": "You play as:",
+      "defaults": {
+        "m": "Alex",
+        "f": "Alex"
+      }
+    },
+    "mirror": {
+      "kicker": "The End",
+      "restart": "Start over"
+    }
+  },
+  "chapters": {
+    "c1": {
+      "mark": "I",
+      "name": "Spring"
+    },
+    "c2": {
+      "mark": "II",
+      "name": "Summer"
+    },
+    "c3": {
+      "mark": "III",
+      "name": "Fall"
+    },
+    "c4": {
+      "mark": "IV",
+      "name": "Winter"
+    },
+    "c5": {
+      "mark": "V",
+      "name": "Spring Again"
+    }
+  },
+  "start": "jarak",
+  "endings": {
+    "a": {
+      "title": "The Missing Page",
+      "closing": [
+        "Koviljka leaves scrambled egg on the doorstep and pretends the wind did it."
+      ]
+    },
+    "b": {
+      "title": "The Third Bench",
+      "closing": [
+        "On the third bench there is still a warm circle, as wide as Crumb’s head."
+      ]
+    },
+    "c": {
+      "title": "The Other Purr",
+      "closing": [
+        "The hens were the first to dare to speak, and then the village."
+      ]
+    }
+  },
+  "nodes": {
+    "jarak": {
+      "chapter": "c1",
+      "showChapter": true,
+      "img": "jarak",
+      "paragraphs": [
+        {
+          "t": "The rain stopped half an hour ago, and you are shouldering a board for Koviljka’s fence. From the ditch by the road comes a thin, stubborn voice, like a glass stopper squeaking in a bottle.",
+          "lead": "A morning after rain."
+        },
+        {
+          "t": "You set the board down. In the brown water, on a tuft of bluish grass, sits a kitten the size of your hand. Its fur is gray-green and stuck together, with pale spots, and its ears are as round as two buttons.",
+          "lead": "Something in the ditch."
+        },
+        {
+          "t": "“Good morning. You’ve made yourself nice and comfortable.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "The kitten opens its mouth wide enough to show its whole pink palate, but no sound comes out. Only then, very late, the squeak arrives.",
+          "lead": "A reply from the ditch."
+        },
+        {
+          "t": "“All right, I heard you. Take it easy.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Down the road comes Boško, the village postman, on a bicycle whose bell only rings downhill. He stops with one foot in the mud and looks at the ditch, then at you, then at the ditch again.",
+          "lead": "A bicycle bell."
+        },
+        {
+          "t": "“I never tell anybody anything, you know that. So tell me what it is, so I know what I’m not going to tell anybody.”",
+          "lead": "Boško has a rule.",
+          "who": "Boško"
+        },
+        {
+          "t": "“A kitten.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“A kitten. Lovely. Our cats don’t have their kittens in ditches, but all right, who am I to give cats advice.”",
+          "lead": "Boško is satisfied.",
+          "who": "Boško"
+        },
+        {
+          "t": "“Cats don’t have kittens in ditches. This one seems to be an exception.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "You wade in up to your ankles and pick it up. It doesn’t fight. It shivers all over and at once looks for the warmest place you have, which is you.",
+          "lead": "You climb into the ditch."
+        },
+        {
+          "t": "Boško is already turning his bicycle toward the village. He has three letters for the upper end and one piece of news that he will tell nobody. The bell does not ring, because now the road goes uphill.",
+          "lead": "Boško rides off."
+        },
+        {
+          "t": "“Don’t tell anyone, Boško.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Of course I won’t. Who on earth would care about your wet kitten?”",
+          "lead": "Boško promises.",
+          "who": "Boško"
+        },
+        {
+          "t": "The sun breaks through and two shadows stretch beneath you, one sharp and one faint. The pale ring crosses the sky, as it does every day. You are not looking at it; you are watching the kitten yawn.",
+          "lead": "Two shadows on the road."
+        },
+        {
+          "t": "“Let’s go home. I have a stove.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Your grandmother’s house is a few minutes on foot, and the kitten is shaking. You have a cap on your head, a thick sweater and an empty tool pail.",
+          "lead": "How to carry it."
+        }
+      ],
+      "prompt": "It’s wet, tiny and cold.",
+      "choices": [
+        {
+          "id": "s1_kapa",
+          "text": "You take off your cap and wrap it up in it.",
+          "next": "kuhinja"
+        },
+        {
+          "id": "s1_dzemper",
+          "text": "You tuck it under your sweater, against your stomach.",
+          "next": "kuhinja"
+        },
+        {
+          "id": "s1_kanta",
+          "text": "You make it a nest of rags in the tool pail.",
+          "next": "kuhinja"
+        }
+      ]
+    },
+    "kuhinja": {
+      "chapter": "c1",
+      "img": "kuhinja",
+      "paragraphs": [
+        {
+          "t": "At home you set it down by the stove, cap and all. The kitten will not get out. It turns around three times, rests its chin on the brim and looks at you as if the cap had always been its own.",
+          "lead": "In the cap, by the stove.",
+          "if": {
+            "pick": "s1_kapa"
+          }
+        },
+        {
+          "t": "At home the kitten hooks its claws into the wool and won’t let go. In the end the sweater goes on a chair, kitten in the sleeve.",
+          "lead": "A damp stomach.",
+          "if": {
+            "pick": "s1_dzemper"
+          }
+        },
+        {
+          "t": "At home you set the pail by the stove. The kitten looks at the rags, then at the inside of the pail, then lies down right on your hammers and has no plans to give them back.",
+          "lead": "A pail for a bed.",
+          "if": {
+            "pick": "s1_kanta"
+          }
+        },
+        {
+          "t": "Grandma’s kitchen is small: a stove, a table, two chairs and a cupboard of glasses nobody has used since last winter. You came back a year ago, and everything still stands where you found it.",
+          "lead": "The kitchen smells of firewood."
+        },
+        {
+          "t": "“Now let’s eat something, you and I.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "The door opens without a knock. Koviljka, your neighbor of seventy-two, comes in with an apron full of eggs and an eye for anything out of place.",
+          "lead": "Koviljka at the door."
+        },
+        {
+          "t": "“Your board is lying in the middle of the road. Gvozden’s dog walked over it and now he thinks it’s his board.”",
+          "lead": "Koviljka asks about the board.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“I’ll get it. I had a guest.”",
+          "lead": "An explanation.",
+          "who": "Ti"
+        },
+        {
+          "t": "“What guest. That’s a kitten. A kitten isn’t a guest, a kitten is a worry. Has it got a tail?”",
+          "lead": "Koviljka sees the guest.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“It has.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Then it’s a kitten. Without a tail, it’d be something out of the Book that you take to the vet.”",
+          "lead": "Koviljka delivers a verdict.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“And a vet has nothing to do with a kitten?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“The vet deals with whatever is in the Book. If it’s a kitten, it’s a kitten. If it isn’t, let it go back where it came from.”",
+          "lead": "Koviljka on the vet.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "Everyone in the valley knows the Book of Animals: fat, cloth-bound, one in every school. It holds every hen, goat and cat the settlers brought. The planet had none of its own.",
+          "lead": "The Book of Animals."
+        },
+        {
+          "t": "“So everything’s on the list. Even the hens?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Koviljka sets one egg on the table, puts it back in her apron, then sets it down again. She watches the kitten, which is staring at the egg as at a second guest.",
+          "lead": "Koviljka sets down an egg."
+        },
+        {
+          "t": "“I wouldn’t give it anything. Food ties them to a house. But if you must, don’t give it mine, I’ve got to live on something.”",
+          "lead": "Koviljka advises.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“I won’t touch yours, Koviljka.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Out of the apron, from under the eggs, Koviljka draws a small piece of fresh cheese and, as if by accident, leaves it on the edge of the table. Then she pretends to look out the window.",
+          "lead": "Cheese comes out of the apron."
+        },
+        {
+          "t": "On the table is the cheese Koviljka did not bring. There is milk in the jug, and on the stove grandma’s beans, which you cooked last night from memory.",
+          "lead": "What to give it."
+        }
+      ],
+      "prompt": "The kitten looks at you and opens its mouth without a sound.",
+      "choices": [
+        {
+          "id": "s2_sir",
+          "text": "You give it Koviljka’s cheese.",
+          "next": "papuca"
+        },
+        {
+          "id": "s2_mleko",
+          "text": "You pour it milk in a saucer.",
+          "next": "papuca"
+        },
+        {
+          "id": "s2_pasulj",
+          "text": "You offer it a spoonful of beans.",
+          "next": "papuca"
+        }
+      ]
+    },
+    "papuca": {
+      "chapter": "c1",
+      "paragraphs": [
+        {
+          "t": "The cheese is gone faster than you could put it down. Koviljka turns from the window and says the cheese isn’t hers, she found it, and tomorrow it must be found elsewhere.",
+          "lead": "Crumb eats.",
+          "if": {
+            "pick": "s2_sir"
+          }
+        },
+        {
+          "t": "The milk goes down to the bottom, and then the kitten licks the saucer until it slides to the doorstep. Koviljka says that is bad manners and tomorrow she will bring a deeper one.",
+          "lead": "Crumb drinks.",
+          "if": {
+            "pick": "s2_mleko"
+          }
+        },
+        {
+          "t": "The kitten eats three spoonfuls of beans and rolls onto its back, helpless with happiness. Koviljka watches it for a long time, then asks you for the recipe. It is the first time she has asked you for anything.",
+          "lead": "Crumb and the beans.",
+          "if": {
+            "pick": "s2_pasulj"
+          }
+        },
+        {
+          "t": "Three weeks on, the kitten has a name: Crumb, because she is so small. When you click your tongue, she comes. When Koviljka or Boško click theirs, she stares at the wall.",
+          "lead": "The third week."
+        },
+        {
+          "t": "“Crumb. Over here.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Crumb scampers up, bumps her head on your shin and purrs. The sound is deep, far too deep for so small a body, and the glasses in the cupboard hum softly.",
+          "lead": "Crumb comes."
+        },
+        {
+          "t": "“Crumb, enough. You’ll wake the pot.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Koviljka, who only came to return a pot, sits in your chair asleep with her mouth open. She wakes only when Crumb stops purring.",
+          "lead": "Koviljka sleeps."
+        },
+        {
+          "t": "“You were asleep, Koviljka.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“I was not asleep. I was thinking with my eyes shut, that’s how it’s done at my age.”",
+          "lead": "Koviljka was not asleep.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“I see. With your eyes shut and your mouth open.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "The suns go down one after the other. In Koviljka’s yard the hens suddenly fall silent, all at once, as if someone had put a lid on them. Crumb gets up and looks toward the mountain.",
+          "lead": "Dusk in the yard."
+        },
+        {
+          "t": "“The wind. When it blows from up top, the hens put on airs. And your kitten is looking at the wind, so much for brains.”",
+          "lead": "Koviljka blames the wind.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“There’s no wind, Koviljka.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Then there’s a wind you can’t see. I’ve been here seventy-two years, I know our winds.”",
+          "lead": "Koviljka stands firm.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“Winds, then. Good night, winds.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "The next morning Koviljka is on your doorstep in one slipper. The other, blue with a pompom, you find under your own bed, with half a pompom and the marks of very small teeth.",
+          "lead": "Morning and a slipper."
+        },
+        {
+          "t": "“Good morning. Is something wrong?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“I had two slippers. I had them last night, and now I have one. And nobody tell me the wind ate it.”",
+          "lead": "Koviljka wants her slipper.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“Nobody said it did.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Crumb sits in the middle of the kitchen with a tuft of blue pompom on her whiskers, looking at the ceiling, perfectly innocent.",
+          "lead": "Crumb does not help."
+        }
+      ],
+      "prompt": "Koviljka is waiting, and the blue pompom is on Crumb’s whiskers.",
+      "choices": [
+        {
+          "id": "s3_istina",
+          "text": "“Crumb ate it. I’ll get you a new pair.”",
+          "next": "trg"
+        },
+        {
+          "id": "s3_vetar",
+          "text": "“Maybe it was the wind after all.”",
+          "next": "trg"
+        },
+        {
+          "id": "s3_svoja",
+          "text": "You say nothing and hand her one of grandma’s slippers.",
+          "next": "trg"
+        }
+      ]
+    },
+    "trg": {
+      "chapter": "c2",
+      "showChapter": true,
+      "img": "trg",
+      "paragraphs": [
+        {
+          "t": "Even in midsummer, Koviljka tells the village how you owned up about the slipper. She says it was the first honest act in the valley since the third bench disappeared.",
+          "lead": "Koviljka and the pompom.",
+          "if": {
+            "pick": "s3_istina"
+          }
+        },
+        {
+          "t": "Ever since, Koviljka has been telling everyone that there is a wind in the valley that eats slippers. Gvozden has already asked for a written report on that wind.",
+          "lead": "The wind and the pompom.",
+          "if": {
+            "pick": "s3_vetar"
+          }
+        },
+        {
+          "t": "Koviljka now wears one of grandma’s slippers with her one blue one, and says they make a good pair, they just don’t agree on direction.",
+          "lead": "Grandma’s slippers.",
+          "if": {
+            "pick": "s3_svoja"
+          }
+        },
+        {
+          "t": "“Good morning, Crumb. Scoot over a bit.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "The village is called Three Benches, and there are two on the square. Every story about the third is different. Crumb, now the size of a sheepdog, lies across one bench and half of the other.",
+          "lead": "A square with two benches."
+        },
+        {
+          "t": "“What happened to the third bench?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“It burned in the stove, that big winter. I did the stoking. I’m not sorry, it was wobbly.”",
+          "lead": "Koviljka knows about the third bench.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“You burned a public bench?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“It was sent off by post for repair and never arrived. I’d know, I’m the postman, but I don’t tell anybody anything.”",
+          "lead": "Boško knows better.",
+          "who": "Boško"
+        },
+        {
+          "t": "“Nobody but us, now.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Gvozden, head of the village council, arrives, notebook under arm. He is big, fifty-odd, and likes a rule for everything in advance.",
+          "lead": "Gvozden arrives."
+        },
+        {
+          "t": "“There never was a third bench. The village name was approved by mistake. And this cat is lying on public property without a permit, and we have a rule for that, or we will.”",
+          "lead": "Gvozden has a position.",
+          "who": "Gvozden"
+        },
+        {
+          "t": "“She’s not taking up a whole bench.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“She is taking up one and a half. First item on the agenda: may a cat sit on two benches at once. Second: may a cat vote.”",
+          "lead": "Gvozden opens the notebook.",
+          "who": "Gvozden"
+        },
+        {
+          "t": "“What would she vote for?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Crumb rolls onto her side and purrs. Gvozden begins to read item one, reaches “at once” and falls asleep standing, the notebook on his chest. Boško follows, then two women at the fountain.",
+          "lead": "Purring on the square."
+        },
+        {
+          "t": "“Good night, council.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Gvozden’s notebook slips to the ground and falls open at a page headed “Rule on Sleeping at Meetings.” The page is blank. He was probably writing it next to Crumb.",
+          "lead": "A meeting in its sleep."
+        },
+        {
+          "t": "The only one awake is Relja, a boy of nine with a pencil behind his ear. Purring works less on the young, he says. He pulls you by the sleeve to the school, where her height is marked on the door frame.",
+          "lead": "Relja measures."
+        },
+        {
+          "t": "“How come you’re not asleep, Relja?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“In April she was under my hand. In May, at the latch. Now she’s at the third nail. If she goes on, by winter she’ll be higher than the door.”",
+          "lead": "Relja has proof.",
+          "who": "Relja"
+        },
+        {
+          "t": "“Cats don’t get higher than doors.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“How long does it take you to measure her?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“One minute if she’s awake, ten if she’s purring, because then I have to correct myself. Today I corrected myself three times.”",
+          "lead": "Relja has a method.",
+          "who": "Relja"
+        },
+        {
+          "t": "“I looked in the Book. The biggest cat is drawn next to a bucket. This one is bigger than two buckets.”",
+          "lead": "Relja has doubts.",
+          "who": "Relja"
+        },
+        {
+          "t": "“Two buckets. I see.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "By summer Crumb has outgrown your kitchen: every morning she carries the table to the door on her back. Koviljka offers the henhouse, loudly and with disgust. Relja offers the school storeroom. Up on the hill stands your old barn.",
+          "lead": "Where she will live."
+        }
+      ],
+      "prompt": "Somebody has to give her a roof, and yours is too small.",
+      "choices": [
+        {
+          "id": "s4_koka",
+          "text": "With Koviljka, in the henhouse.",
+          "next": "koka",
+          "w": {
+            "b": 1
+          }
+        },
+        {
+          "id": "s4_skola",
+          "text": "At the school, with Relja.",
+          "next": "skola",
+          "w": {
+            "a": 1
+          }
+        },
+        {
+          "id": "s4_ambar",
+          "text": "In your old barn on the hill.",
+          "next": "ambar_leto",
+          "w": {
+            "c": 1
+          }
+        }
+      ]
+    },
+    "koka": {
+      "chapter": "c2",
+      "img": "kokosinjac",
+      "paragraphs": [
+        {
+          "t": "Koviljka’s henhouse was built for twelve hens and has a roof you patched last fall. Crumb goes in with her front half. The back half stays out, calmly swishing its tail in the mud.",
+          "lead": "A henhouse to measure."
+        },
+        {
+          "t": "“It’s a disgrace. I used to feed hens here, and now I feed your kitten and the hens watch me feed a kitten.”",
+          "lead": "Koviljka complains.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“You feed her?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“I don’t feed. I leave. If I leave a bit of scrambled egg on the doorstep, that’s between the doorstep and me.”",
+          "lead": "Koviljka denies it.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "The first day the hens stick to the far end of the yard. By the third, one is sleeping on Crumb’s back. Koviljka sees it and says that hen was always odd.",
+          "lead": "The hens adjust."
+        },
+        {
+          "t": "“I thought she was scared of them.”",
+          "lead": "A surprise.",
+          "who": "Ti"
+        },
+        {
+          "t": "That night Koviljka taps at your window in her nightgown. Sleepless since she was fifty-two, she calls you to see a wonder: she slept four hours, on the little bench by the henhouse, next to Crumb.",
+          "lead": "The night shift."
+        },
+        {
+          "t": "“Tell anyone and I’ll deny it. And I’m taking my coat, because it’s cold out, and the kitten is warm, and that’s all there is to it.”",
+          "lead": "Koviljka won’t admit it.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“Nobody. Not even Boško.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Boško least of all. He’d tell three villages, and quietly, so everyone hears.”",
+          "lead": "Koviljka laughs.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "At dusk the hens fall silent again, all at once. Crumb stands up, knocks over the trough with her rear and looks toward the mountain. Her ears turn to the upper path, as if someone up there were clicking.",
+          "lead": "Dusk without hens."
+        },
+        {
+          "t": "“Do you hear something, Crumb?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Koviljka says it’s the wind, and that she heard it as a girl too, every fifth year, always from up top. Then she denies saying it.",
+          "lead": "Koviljka remembers."
+        },
+        {
+          "t": "“Every fifth year?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“I said wind. Go to bed. I’ll sit here a while, so my hens don’t run off.”",
+          "lead": "Koviljka changes the story.",
+          "who": "Koviljka"
+        }
+      ],
+      "prompt": "Crumb is still standing, listening to the upper path.",
+      "choices": [
+        {
+          "id": "s5_zovni",
+          "text": "You click your tongue to call her to you.",
+          "next": "jesen"
+        },
+        {
+          "id": "s5_slusaj",
+          "text": "You stand beside her and listen.",
+          "next": "jesen"
+        },
+        {
+          "id": "s5_vrata",
+          "text": "You shut the gate to the upper path.",
+          "next": "jesen"
+        }
+      ]
+    },
+    "skola": {
+      "chapter": "c2",
+      "img": "skola",
+      "paragraphs": [
+        {
+          "t": "The storeroom off the classroom has one door, one window and two shelves of old globes. Crumb goes in, inspects every globe and rolls one to Relja’s feet, as a present.",
+          "lead": "A classroom with a guest."
+        },
+        {
+          "t": "“She’s staying forever. It’s summer break, nobody comes, and I’ll come every day and measure her.”",
+          "lead": "Relja is overjoyed.",
+          "who": "Relja"
+        },
+        {
+          "t": "“And feed her?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Dad says I can only take from home what nobody wants to eat. So, everything Dad cooks.”",
+          "lead": "Relja has a plan.",
+          "who": "Relja"
+        },
+        {
+          "t": "Relja brings the Book of Animals, heavier than he is, and opens it at cats. Seven pages of cats: black, striped, with tufted ears. Not one with spots that change, and Crumb’s have been turning yellow since May.",
+          "lead": "A book on a desk."
+        },
+        {
+          "t": "“Maybe they didn’t get around to drawing her.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“The teacher says if an animal isn’t in the Book, it doesn’t exist. And this one is licking my elbow right now, so somebody’s wrong.”",
+          "lead": "Relja doesn’t buy it.",
+          "who": "Relja"
+        },
+        {
+          "t": "He tears a sheet from his notebook and draws. First the ears, then the spots, one by one, number by number. At the top he writes “The Page That Isn’t There.” Then he crosses it out and writes “The Missing Page,” because it’s nicer.",
+          "lead": "Relja draws."
+        },
+        {
+          "t": "“How many spots does she have?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Thirty-one on the left side, thirty on the right. Last night it was thirty each. She grows and there’s more of them.”",
+          "lead": "Relja has counted.",
+          "who": "Relja"
+        },
+        {
+          "t": "At dusk the glass case of soil samples begins to hum, thin, then deeper. Crumb is not purring. She is listening, her ears turned to the mountain, and the hum is coming from outside, from the upper path.",
+          "lead": "The case hums."
+        },
+        {
+          "t": "“It’s not her. Look, her mouth is shut.”",
+          "lead": "Relja notices first.",
+          "who": "Relja"
+        },
+        {
+          "t": "“Then what is it?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Grandpa used to say the mountain snores sometimes. Every fifth year, he said, so nobody gets up to wake it.”",
+          "lead": "Relja shrugs.",
+          "who": "Relja"
+        },
+        {
+          "t": "The hum breaks off mid-note. Crumb stays a moment longer like a statue, then lies down, and Relja writes in the margin: “Listens.”",
+          "lead": "The humming stops."
+        }
+      ],
+      "prompt": "Relja holds his pencil and looks at you.",
+      "choices": [
+        {
+          "id": "s5_boja",
+          "text": "You give him your colored pencils.",
+          "next": "jesen"
+        },
+        {
+          "id": "s5_sapa",
+          "text": "You hold Crumb’s paw so he can trace it.",
+          "next": "jesen"
+        },
+        {
+          "id": "s5_uho",
+          "text": "You tell him to note down when the mountain snores, too.",
+          "next": "jesen"
+        }
+      ]
+    },
+    "ambar_leto": {
+      "chapter": "c2",
+      "img": "ambar",
+      "paragraphs": [
+        {
+          "t": "The barn is crooked, old and yours, with a hole in the roof you’ve meant to patch since last winter. The grass around it is yellow as straw, and from up here you see the village and both benches.",
+          "lead": "The barn on the hill."
+        },
+        {
+          "t": "Crumb circles the barn three times, then lies down right under the hole in the roof and gazes at the sky. The hole seems to be her main selling point.",
+          "lead": "Moving in."
+        },
+        {
+          "t": "“I’ll patch it. One of these days.”",
+          "lead": "A promise.",
+          "who": "Ti"
+        },
+        {
+          "t": "By the second day half the village is climbing the hill “just to look.” Koviljka brings eggs, which she is not bringing for the cat. Boško brings mail that is not for you. Gvozden brings a measuring cord.",
+          "lead": "Visitors on the hill."
+        },
+        {
+          "t": "“A barn on the hill counts as village property until proven otherwise. An animal in a barn counts as barn. Therefore, we have a village animal.”",
+          "lead": "Gvozden measures.",
+          "who": "Gvozden"
+        },
+        {
+          "t": "“That is my animal.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Excellent. Then your animal pays the village tax on a roof it hasn’t got.”",
+          "lead": "Gvozden writes it down.",
+          "who": "Gvozden"
+        },
+        {
+          "t": "Crumb purrs. Gvozden sits on a bale of hay and finishes his sentence asleep. Koviljka lies down on her coat. Boško dozes off with a letter in his mouth.",
+          "lead": "Purring on the hill."
+        },
+        {
+          "t": "“Lovely. Now I’ve got some quiet.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "While they sleep, you look at the old post by the door. Far above your reach run four deep grooves. They are old, blackened by rain, older than your grandmother.",
+          "lead": "Marks on the post."
+        },
+        {
+          "t": "“Who sharpened their claws here?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Crumb does not look at the post. She stands, draws in the air and turns her ears to the mountain. At dusk all the birds on the hill fall silent at once, and from inside the barn you hear an old tin can humming.",
+          "lead": "Crumb listens."
+        },
+        {
+          "t": "“The wind. It always blows from that side when the goats won’t go up. And not one has gone up since my grandmother.”",
+          "lead": "Koviljka wakes.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“Why don’t they go up?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Because they’re smarter than you. Give me my coat, it’s cold, and don’t look at me like that, I was only resting my legs.”",
+          "lead": "Koviljka gets up.",
+          "who": "Koviljka"
+        }
+      ],
+      "prompt": "Her ears are still turned to the mountain.",
+      "choices": [
+        {
+          "id": "s5_brazda",
+          "text": "You measure the grooves on the post with your hand.",
+          "next": "jesen"
+        },
+        {
+          "id": "s5_sedni",
+          "text": "You sit down by Crumb and listen with her.",
+          "next": "jesen"
+        },
+        {
+          "id": "s5_zovni2",
+          "text": "You click your tongue to bring her back.",
+          "next": "jesen"
+        }
+      ]
+    },
+    "jesen": {
+      "chapter": "c3",
+      "showChapter": true,
+      "img": "ambar",
+      "paragraphs": [
+        {
+          "t": "Since that evening you click whenever the hens fall silent. Crumb comes, but more slowly each time, one ear still turned uphill.",
+          "lead": "Clicking at dusk.",
+          "if": {
+            "pick": "s5_zovni"
+          }
+        },
+        {
+          "t": "You have listened with her ever since. By now you know the purr from the mountain because it makes your teeth buzz.",
+          "lead": "Listening at dusk.",
+          "if": {
+            "pick": "s5_slusaj"
+          }
+        },
+        {
+          "t": "Relja has worn your pencils down to stubs, the green and yellow most. Now he draws the mountain with ears.",
+          "lead": "Relja’s pencils.",
+          "if": {
+            "pick": "s5_boja"
+          }
+        },
+        {
+          "t": "The traced paw hangs on the school wall. Every week Relja traces it again, and every week he runs out of paper.",
+          "lead": "A paw on the wall.",
+          "if": {
+            "pick": "s5_sapa"
+          }
+        },
+        {
+          "t": "You have sat together at dusk ever since. Crumb listens to the mountain, and you listen to Crumb.",
+          "lead": "The two of you at dusk.",
+          "if": {
+            "pick": "s5_sedni"
+          }
+        },
+        {
+          "t": "The clicking still works, but now Crumb looks up twice before she lies down beside you.",
+          "lead": "The click still works.",
+          "if": {
+            "pick": "s5_zovni2"
+          }
+        },
+        {
+          "t": "The gate to the upper path has stayed shut, but Crumb jumps it every evening, then comes back and looks at you as if it were your idea.",
+          "lead": "You watch the upper side.",
+          "if": {
+            "pick": "s5_vrata"
+          }
+        },
+        {
+          "t": "Relja has thirteen evenings of mountain snoring in his notebook by now, with a little spot drawn next to each.",
+          "lead": "Notes on the snoring.",
+          "if": {
+            "pick": "s5_uho"
+          }
+        },
+        {
+          "t": "You measured the grooves on the post with your own hand: four of them, each wider than your thumb. You have not told anyone.",
+          "lead": "The grooves.",
+          "if": {
+            "pick": "s5_brazda"
+          }
+        },
+        {
+          "t": "“I know, Crumb. You don’t want to go up. Or you do.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Fall has come and Crumb is as big as a calf. Henhouse, storeroom, kitchen: she fits nowhere anymore. That leaves your barn on the hill, and even there she goes in sideways.",
+          "lead": "Fall and the barn."
+        },
+        {
+          "t": "Up on the hill, every evening, she tries to get into your old cap. Exactly one paw fits. She purrs and falls asleep like that.",
+          "lead": "An old habit.",
+          "if": {
+            "pick": "s1_kapa"
+          }
+        },
+        {
+          "t": "“Come on in, there’s room. For now.”",
+          "lead": "What you say.",
+          "who": "Ti",
+          "if": {
+            "pick": "s1_kapa"
+          }
+        },
+        {
+          "t": "Every evening she asks for your sweater, the one with the hole. Today it sits on her head like a hat, and she doesn’t notice.",
+          "lead": "An old habit.",
+          "if": {
+            "pick": "s1_dzemper"
+          }
+        },
+        {
+          "t": "“Come on in, there’s room. For now.”",
+          "lead": "What you say.",
+          "who": "Ti",
+          "if": {
+            "pick": "s1_dzemper"
+          }
+        },
+        {
+          "t": "Every evening she pushes her muzzle into your tool pail. Only her nose goes in, but she stands like that for a long time, as if remembering.",
+          "lead": "An old habit.",
+          "if": {
+            "pick": "s1_kanta"
+          }
+        },
+        {
+          "t": "“Come on in, there’s room. For now.”",
+          "lead": "What you say.",
+          "who": "Ti",
+          "if": {
+            "pick": "s1_kanta"
+          }
+        },
+        {
+          "t": "“Someone’s coming up the hill. Out of breath.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Up comes Boško, without his bicycle and red all over. Behind him come Koviljka and Relja. In his bag is a large white envelope with a blue edge.",
+          "lead": "Boško on the hill."
+        },
+        {
+          "t": "“I didn’t tell anybody. Except one man at the post office down in the valley. And his sister. And he, I believe, mentioned it to the Museum.”",
+          "lead": "Boško confesses.",
+          "who": "Boško"
+        },
+        {
+          "t": "“The Museum? The one with the Book?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“The Museum. They’re sending a form. They say this is phase one, and phase two is a new phase.”",
+          "lead": "Boško hands over the envelope.",
+          "who": "Boško"
+        },
+        {
+          "t": "The Museum in the far city keeps the Book. It is polite, slow and distant, and it asks everything in order: “Name of animal. Number of legs. If more than four, attach reason.”",
+          "lead": "The form."
+        },
+        {
+          "t": "“Four. No reason needed.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“There’s more: “Does the animal have feathers? If not, explain why.” The Museum is really curious.”",
+          "lead": "Relja reads on.",
+          "who": "Relja"
+        },
+        {
+          "t": "“How many pages is it?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Nine. The last one is for the signature of whoever saw the animal, and there’s room for the animal’s signature too.”",
+          "lead": "Boško counts.",
+          "who": "Boško"
+        },
+        {
+          "t": "“The animal’s signature?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Koviljka takes the form, holds it too far from her eyes and says nothing for a long time. Then she says something that stops everything.",
+          "lead": "Koviljka reads."
+        },
+        {
+          "t": "“Write into the Book an animal that’s from here, that nobody brought, and the valley closes. No goats on the high pasture. No new roofs.”",
+          "lead": "Koviljka is not joking.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“No new roofs?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“And visitors on both benches. That’s what the old rules said, my grandmother read them to the stove.”",
+          "lead": "Koviljka goes on.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“Who would be sitting on our benches?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“People with glasses. People who ask where the toilet is. And I’d tell them, but not gladly.”",
+          "lead": "Koviljka on visitors.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“You’d tell them where the toilet is.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“But if nobody says anything, nobody will come who knows how to treat her. What if she gets sick?”",
+          "lead": "Relja sees the other side.",
+          "who": "Relja"
+        },
+        {
+          "t": "Crumb lies there lazily licking a paw as big as your plate. The form lies on a bale of hay, and the pencil is already in your hand, because somehow everyone is looking at you.",
+          "lead": "A pencil in hand."
+        },
+        {
+          "t": "“Why me?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Because you’re the only one she listens to. I call her all day and she stares at the wall. You click and there she is.”",
+          "lead": "Koviljka answers.",
+          "who": "Koviljka"
+        }
+      ],
+      "prompt": "At the top of the form it says: “Kind of animal.”",
+      "choices": [
+        {
+          "id": "s7_istina",
+          "text": "You fill in everything as it is, spots and purring included.",
+          "next": "vida",
+          "w": {
+            "a": 2
+          }
+        },
+        {
+          "id": "s7_macka",
+          "text": "You write in: “Cat, large.”",
+          "next": "vida",
+          "w": {
+            "b": 2
+          }
+        },
+        {
+          "id": "s7_nista",
+          "text": "You put the form in the bread box and don’t send it.",
+          "next": "vida",
+          "w": {
+            "c": 2
+          }
+        }
+      ]
+    },
+    "vida": {
+      "chapter": "c3",
+      "paragraphs": [
+        {
+          "t": "A woman from the Museum, Vida by name, arrives after all, on the last bus before the snow. One form was so thorough, she says, that they read it aloud, so she came at once.",
+          "lead": "The last bus.",
+          "if": {
+            "pick": "s7_istina"
+          }
+        },
+        {
+          "t": "A woman from the Museum, Vida by name, arrives after all, on the last bus before the snow. The Museum, she says, has no other “Cat, large,” and someone wanted to know how large.",
+          "lead": "The last bus.",
+          "if": {
+            "pick": "s7_macka"
+          }
+        },
+        {
+          "t": "A woman from the Museum, Vida by name, arrives after all, on the last bus before the snow. Boško, she says, wrote to the Museum on his own, just in case.",
+          "lead": "The last bus.",
+          "if": {
+            "pick": "s7_nista"
+          }
+        },
+        {
+          "t": "“You’re from the Museum?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "She is about thirty, her dark hair tied in a scarf, with a suitcase full of thin notebooks and a smile that lasts until she sees Crumb. Then she stops, and the suitcase drops on her foot.",
+          "lead": "Vida and her suitcase."
+        },
+        {
+          "t": "“Can I help you with that suitcase?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“I know every cat in the Book. Every one. From the house cat to the one with tufts. I’m just afraid of everything bigger than a hen.”",
+          "lead": "Vida introduces herself.",
+          "who": "Vida"
+        },
+        {
+          "t": "“How much bigger than a hen is this one?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“About forty hens. Please stand between me and her. Don’t move.”",
+          "lead": "Vida calculates.",
+          "who": "Vida"
+        },
+        {
+          "t": "Crumb comes up, lowers her head and sniffs her knees. Vida does not breathe. Crumb purrs, and Vida, the fear still on her face, topples into the hay and falls asleep.",
+          "lead": "Crumb introduces herself."
+        },
+        {
+          "t": "“It happens to everybody.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "By the time she wakes there is no bus until spring. The pass closes with the first big snow. Vida sits on a bale looking at her shoes, which are city shoes, wondering where to sleep.",
+          "lead": "The bus is gone."
+        },
+        {
+          "t": "“Those are city shoes.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“You’ll sleep at my place, I’ve got a bed nobody uses. And a hen, so you have something smaller than you.”",
+          "lead": "Koviljka offers a room.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“What will you do here until spring?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“I check. If it’s a cat, I write “cat” and leave. If it’s not in the Book, I write a new page. And that hasn’t happened as long as there’s been a Book.”",
+          "lead": "Vida explains.",
+          "who": "Vida"
+        },
+        {
+          "t": "Vida picks up Relja’s Missing Page, with the spots and the paw. She studies it a long while, corrects one arrow, then remembers she is afraid and gets behind you.",
+          "lead": "Vida and Relja’s page."
+        },
+        {
+          "t": "“Easy now. She doesn’t bite.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“I don’t write “doesn’t bite” until the winter is over. That’s in the Museum rules, page one hundred and nine. Or it’s in mine.”",
+          "lead": "Vida isn’t sure.",
+          "who": "Vida"
+        },
+        {
+          "t": "Crumb rests on her front paws. Over the fall her spots have turned the color of brick and, when she purrs, they shimmer softly, slowly, like embers under ash.",
+          "lead": "What to show her first."
+        }
+      ],
+      "prompt": "Vida holds her notebook, waiting for you to show her something.",
+      "choices": [
+        {
+          "id": "s8_pege",
+          "text": "You show her how the spots shimmer while she purrs.",
+          "next": "sneg"
+        },
+        {
+          "id": "s8_dovratak",
+          "text": "You take her to Relja’s door frame.",
+          "next": "sneg"
+        },
+        {
+          "id": "s8_caj",
+          "text": "You make her tea first and show her nothing.",
+          "next": "sneg"
+        }
+      ]
+    },
+    "sneg": {
+      "chapter": "c4",
+      "showChapter": true,
+      "img": "sneg",
+      "paragraphs": [
+        {
+          "t": "For weeks Vida sat by the barn after every supper, notebook on her knee, drawing the shimmer until her fingers froze.",
+          "lead": "Spots in the dark.",
+          "if": {
+            "pick": "s8_pege"
+          }
+        },
+        {
+          "t": "Vida copied the door frame in the first week, then added a line every week, with date and temperature.",
+          "lead": "The door frame.",
+          "if": {
+            "pick": "s8_dovratak"
+          }
+        },
+        {
+          "t": "Vida still talks about that tea. She says nobody had ever shown her something by showing nothing.",
+          "lead": "The tea.",
+          "if": {
+            "pick": "s8_caj"
+          }
+        },
+        {
+          "t": "“Are you cold, Crumb?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "It snows for three days. The village is white, the windows yellow, and both benches wear caps of snow. Crumb no longer fits the barn door; she lies on the square between the benches, the snow melting on her.",
+          "lead": "The first snow."
+        },
+        {
+          "t": "Koviljka is knitting her a cape out of five old sweaters. She says it is for goats. No goat here is that size, and she knows it.",
+          "lead": "Winter habits."
+        },
+        {
+          "t": "“For which goats, Koviljka?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Future ones. I plan ahead, unlike some who cry because the roof won’t patch itself.”",
+          "lead": "Koviljka won’t admit it.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "At night they sleep against her in turns: Koviljka, Boško, who says he is guarding the mail, and a baby from the lower end, which otherwise does not sleep at all.",
+          "lead": "Winter beside Crumb."
+        },
+        {
+          "t": "“Mail? What mail?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“The mail I’ll be bringing in spring. Somebody should be here when it arrives, and it’s warm here.”",
+          "lead": "Boško on the mail.",
+          "who": "Boško"
+        },
+        {
+          "t": "“It is warm, I’ll give you that.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "One night every glass in the village hums together. Crumb rises. Out of her comes a purr, quiet and questioning, and then an answer arrives from the mountain, far deeper. Snow slides off the roofs.",
+          "lead": "The second week."
+        },
+        {
+          "t": "“Did you hear that?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“I heard nothing. And I won’t tell anyone I heard nothing from the mountain, three times, loud and clear.”",
+          "lead": "Boško whispers.",
+          "who": "Boško"
+        },
+        {
+          "t": "“Better if nobody says anything, then.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Windows light up one after another. People stand in nightgowns and fur hats looking toward the mountain. Koviljka does not appear; her light just comes on and stays.",
+          "lead": "The village looks up."
+        },
+        {
+          "t": "“I propose that from tonight the mountain may not purr after nine. All in favor, raise your hand. Anyone asleep counts as in favor.”",
+          "lead": "Gvozden has a proposal.",
+          "who": "Gvozden"
+        },
+        {
+          "t": "“The mountain doesn’t know when nine o’clock is.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Koviljka, where are you?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Right here. Having tea. Not looking. If it were only the wind, I wouldn’t even have gotten up.”",
+          "lead": "Koviljka through the window.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "Crumb has gone to the upper gate and will not budge. To every answer from the mountain she answers too. When you click, she turns her head, looks at you and stays.",
+          "lead": "Crumb at the gate."
+        },
+        {
+          "t": "“Crumb. Come here.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "After a long moment she comes over and puts her forehead against your chest. She is so heavy that she knocks you into the snow, and there you stay until she lets you get up.",
+          "lead": "She comes back."
+        }
+      ],
+      "prompt": "The mountain has purred once more, and the village is awake.",
+      "choices": [
+        {
+          "id": "s9_gore",
+          "text": "You stay with her by the upper gate, in the dark.",
+          "next": "jeste_mace"
+        },
+        {
+          "id": "s9_ogrtac",
+          "text": "You lead her back between the benches and cover her with the cape.",
+          "next": "jeste_mace"
+        },
+        {
+          "id": "s9_svetlo",
+          "text": "You all switch on every light in the village, so the mountain sees you’re there.",
+          "next": "jeste_mace"
+        }
+      ]
+    },
+    "jeste_mace": {
+      "chapter": "c4",
+      "img": "skola",
+      "paragraphs": [
+        {
+          "t": "Last night you stood by the upper gate until dawn. A few times Crumb looked at you, then up, as if comparing.",
+          "lead": "By the gate.",
+          "if": {
+            "pick": "s9_gore"
+          }
+        },
+        {
+          "t": "In the morning the five-sweater cape was covered in snow, and Crumb was awake beneath it, her ears turned to the mountain.",
+          "lead": "Under the cape.",
+          "if": {
+            "pick": "s9_ogrtac"
+          }
+        },
+        {
+          "t": "Last night you lit every lamp in the village. The mountain answered more briefly, as if asking what the celebration was.",
+          "lead": "All the lights.",
+          "if": {
+            "pick": "s9_svetlo"
+          }
+        },
+        {
+          "t": "At the school, in the white light from the window, Vida has laid out Relja’s drawings by date: spring, summer, fall. She paces beside them a long while, silent.",
+          "lead": "Vida at the table."
+        },
+        {
+          "t": "“What do you see?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Her ears have been the same size since May. The body grows, the ears don’t. Her paws are too big for her. She behaves like a baby without its mother.”",
+          "lead": "Vida points at the ears.",
+          "who": "Vida"
+        },
+        {
+          "t": "Koviljka sits at a child’s desk with her knees up to her chin. Relja holds his pencil over a blank page. Gvozden sleeps against the wall, though Crumb isn’t even in the room.",
+          "lead": "Koviljka and Relja."
+        },
+        {
+          "t": "“So what is she?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Vida puts the notebook down on the table. Through the window she looks at Crumb’s tail, which lies across the whole yard, and breathes slowly, like someone before a big jump.",
+          "lead": "Vida sets down her notebook."
+        },
+        {
+          "t": "“It’s a kitten.”",
+          "lead": "Vida says it.",
+          "who": "Vida"
+        },
+        {
+          "t": "“A kitten.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Nobody laughs. Koviljka opens her mouth and shuts it. Relja’s pencil drops to the floor and rolls for a long time, all the way to the wall.",
+          "lead": "Silence in the classroom."
+        },
+        {
+          "t": "“If this is a kitten…”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Then whatever is calling her isn’t. Three, maybe four times bigger. Her mother. Waiting for the kitten to climb up before the upper path is buried.”",
+          "lead": "Vida finishes.",
+          "who": "Vida"
+        },
+        {
+          "t": "“The path closes when the second blizzard comes. Grandma used to say: every fifth year something up there calls until it closes.”",
+          "lead": "Koviljka says quietly.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“How long do we have?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Until tomorrow evening. The first blizzard was the introduction. Once the second one starts, not even a dog gets through.”",
+          "lead": "Vida looks at the sky.",
+          "who": "Vida"
+        },
+        {
+          "t": "For the first time Koviljka does not mention the wind. Her fingers fiddle with her scarf, and she says it’s a good thing the kitten at least put on weight.",
+          "lead": "Koviljka leaves the wind out."
+        }
+      ],
+      "prompt": "Vida holds her pencil over a blank page of the Book.",
+      "choices": [
+        {
+          "id": "s10_velika",
+          "text": "“How big is the mother?”",
+          "next": "odluka"
+        },
+        {
+          "id": "s10_cekala",
+          "text": "“How does she know she’s waiting?”",
+          "next": "odluka"
+        },
+        {
+          "id": "s10_cuti",
+          "text": "You keep quiet and watch Crumb’s tail in the yard.",
+          "next": "odluka"
+        }
+      ]
+    },
+    "odluka": {
+      "chapter": "c4",
+      "img": "sneg",
+      "paragraphs": [
+        {
+          "t": "After your question about size, Vida drew you the barn, and then a pair of ears above it. Relja added a house to the drawing, to make it clearer.",
+          "lead": "The size of a mother.",
+          "if": {
+            "pick": "s10_velika"
+          }
+        },
+        {
+          "t": "Vida thought about your question for a long time. She says cats wait by calling, and a mother will not stop until she hears an answer.",
+          "lead": "How she knows.",
+          "if": {
+            "pick": "s10_cekala"
+          }
+        },
+        {
+          "t": "Vida kept quiet with you. Then she said that a tail does not lie: for three days it has been pointing at the upper path.",
+          "lead": "The tail in the yard.",
+          "if": {
+            "pick": "s10_cuti"
+          }
+        },
+        {
+          "t": "“I see. She’s been looking up for three days.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "In the evening the whole village gathers on the square. The two benches fill up; the rest stand. Crumb lies between them, and the snow melts on her in a quiet steam.",
+          "lead": "Two benches in the snow."
+        },
+        {
+          "t": "“Do we have an agenda, Gvozden?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“I open this extraordinary meeting. Item one: who is authorized to call the cat. Item two: who is authorized not to let the cat go.”",
+          "lead": "Gvozden opens the meeting.",
+          "who": "Gvozden"
+        },
+        {
+          "t": "“And item three?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Crumb purrs. Gvozden halts at the word “authorized” and falls asleep. Koviljka takes the notebook out of his hand and puts it under his seat, to keep him warmer.",
+          "lead": "Purring."
+        },
+        {
+          "t": "“Anyone who wants to may speak.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“I want her to stay. I’m old, I don’t sleep, and next to her I sleep. That’s all I have to say, and don’t look at me like that.”",
+          "lead": "Koviljka speaks.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“I hear you, Koviljka.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“If I take back a true page, people will come who know how to look after her. But the valley won’t be yours the way it has been.”",
+          "lead": "Vida speaks.",
+          "who": "Vida"
+        },
+        {
+          "t": "“And you, Boško?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“I have no opinion. I won’t tell it to anyone. It’s just cold up there, and she’s still little, though she doesn’t look it.”",
+          "lead": "Boško speaks.",
+          "who": "Boško"
+        },
+        {
+          "t": "“Relja, what about you?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Her mom is calling her. If my mom called me like that, I’d go. Maybe I’d come back for lunch.”",
+          "lead": "Relja speaks.",
+          "who": "Relja"
+        },
+        {
+          "t": "“I’ve heard everyone.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Nobody asks anything. All eyes are on you, because Crumb listens to no one else: she will not take a step without you.",
+          "lead": "Everyone looks at you."
+        },
+        {
+          "t": "“I know. You’re waiting for me to lead her.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“We’re not waiting for anything. We’re sitting. There’s snow, and the benches are ours.”",
+          "lead": "Koviljka, calmly.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "Crumb raises her head, looks at you, then at the mountain. From the summit comes a long, deep purr. Vida holds the Missing Page, with Relja’s drawing and a pencil.",
+          "lead": "Before you."
+        }
+      ],
+      "prompt": "Snow is falling, Crumb is looking at you, and the mountain awaits an answer.",
+      "choices": [
+        {
+          "id": "s11_reci",
+          "text": "You hand Vida the true page and tell her to take it to the Museum.",
+          "next": "kraj_a1",
+          "w": {
+            "a": 3
+          }
+        },
+        {
+          "id": "s11_zadrzi",
+          "text": "You keep Crumb in the village, and everyone will say the same of her: “a large cat.”",
+          "next": "kraj_b1",
+          "w": {
+            "b": 3
+          }
+        },
+        {
+          "id": "s11_gore",
+          "text": "You stand up and set off with Crumb up the upper path.",
+          "next": "kraj_c1",
+          "w": {
+            "c": 3
+          }
+        }
+      ],
+      "hidden": {
+        "id": "s11_sama",
+        "text": "You sit and wait for Crumb to decide for herself.",
+        "next": "kraj_c1",
+        "w": {
+          "c": 1
+        },
+        "after": 20
+      }
+    },
+    "kraj_a1": {
+      "chapter": "c5",
+      "showChapter": true,
+      "img": "skola",
+      "paragraphs": [
+        {
+          "t": "When the snow had gone, Vida packed the Missing Page into a leather folder. In the school doorway stands Relja with his pencil, measuring Crumb one last time: above the door, by a whole palm.",
+          "lead": "Spring and the page."
+        },
+        {
+          "t": "“I’ll write. The Museum will answer in six months. I’ll be back in four, so you don’t have to wait for the Museum.”",
+          "lead": "Vida promises.",
+          "who": "Vida"
+        },
+        {
+          "t": "“And you’re not afraid anymore?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“I’m afraid. I’m just afraid of lots of other things too, and this is the only one that purrs.”",
+          "lead": "Vida admits.",
+          "who": "Vida"
+        },
+        {
+          "t": "In the mornings Crumb still pushes a paw into your cap, which now has a hole and takes exactly one toe.",
+          "lead": "An old habit.",
+          "if": {
+            "pick": "s1_kapa"
+          }
+        },
+        {
+          "t": "The sweater is hers now. She lies on it, and you don’t ask for it back, because it has no sleeves left.",
+          "lead": "An old habit.",
+          "if": {
+            "pick": "s1_dzemper"
+          }
+        },
+        {
+          "t": "You don’t take the tool pail back. Crumb stuck her muzzle in it once too often and now it is her pail.",
+          "lead": "An old habit.",
+          "if": {
+            "pick": "s1_kanta"
+          }
+        },
+        {
+          "t": "The high pasture is empty. Every evening Koviljka looks up, then at her goats, and says it doesn’t bother her. You no longer put new roofs up in the valley, you only patch old ones.",
+          "lead": "The high pasture."
+        },
+        {
+          "t": "“I’ve still got work. Old roofs leak.”",
+          "lead": "Consolation.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Let them leak. You owe me a patch on my roof for that slipper anyway.”",
+          "lead": "Koviljka on the slipper.",
+          "who": "Koviljka",
+          "if": {
+            "pick": "s3_istina"
+          }
+        },
+        {
+          "t": "“Let them leak. The wind will eat them anyway, like slippers.”",
+          "lead": "Koviljka on the wind.",
+          "who": "Koviljka",
+          "if": {
+            "pick": "s3_vetar"
+          }
+        },
+        {
+          "t": "“Let them leak. Me and your grandma’s slipper stand in the rain same as before.”",
+          "lead": "Koviljka on slippers.",
+          "who": "Koviljka",
+          "if": {
+            "pick": "s3_svoja"
+          }
+        },
+        {
+          "t": "At night, now and then, a deep purr comes down from the mountain. Crumb lifts her head, answers softly and lays it back on your knees.",
+          "lead": "At night, up there."
+        }
+      ],
+      "next": "kraj_a2"
+    },
+    "kraj_a2": {
+      "chapter": "c5",
+      "img": "cover",
+      "paragraphs": [
+        {
+          "t": "In summer the first visitors arrive, polite and quiet, and sit down on both benches. Gvozden hands them a rulebook: “No touching Crumb without a permit.” He falls asleep himself at item three.",
+          "lead": "The first visitors."
+        },
+        {
+          "t": "“Welcome. No touching without a permit.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "The Museum sends a new form, as fat as the Book. On page five it says: “Number of benches. If fewer than three, attach reason.”",
+          "lead": "A third bench on a form."
+        },
+        {
+          "t": "“A goat ate it. It says so in my notebook, and a notebook is more official than Gvozden.”",
+          "lead": "Relja has a reason.",
+          "who": "Relja"
+        },
+        {
+          "t": "“How many benches do we have, Relja?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "The school door frame has twelve pencil lines now. The last is on the ceiling, and above it Relja has drawn a small circle, like two shadows one on top of the other.",
+          "lead": "Measuring."
+        },
+        {
+          "t": "“Where will you go next, Relja?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Up on the school roof. From there you can see both benches, Crumb and all three notebooks of the people who came.”",
+          "lead": "Relja has a plan.",
+          "who": "Relja"
+        },
+        {
+          "t": "In the evening you sit down on a bench, and the visitor beside you asks what that big animal is called. Crumb lies across your shoes and doesn’t care about anything.",
+          "lead": "Your turn."
+        },
+        {
+          "t": "“Crumb.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“I’ll add that at the top of the page. The name goes before the number of legs.”",
+          "lead": "Vida writes it in.",
+          "who": "Vida"
+        },
+        {
+          "t": "On the upper path, in the fresh mud, there are tracks bigger than your hand. They come down toward the village and stop by the first house. Koviljka leaves scrambled egg on the doorstep and walks off without looking.",
+          "lead": "The path to the top."
+        }
+      ],
+      "end": "a"
+    },
+    "kraj_b1": {
+      "chapter": "c5",
+      "showChapter": true,
+      "img": "cover",
+      "paragraphs": [
+        {
+          "t": "The snow melts, and Crumb lies between the benches, bigger than a horse. Asked what that is, the village answers as one, so rehearsed it sounds like a song.",
+          "lead": "Spring on the square."
+        },
+        {
+          "t": "“Cat, large. I had one just like it, only smaller. And this one’s smaller than she looks, it’s the light.”",
+          "lead": "Koviljka answers first.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“You seem to have a gift.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Vida did not leave. She sent the Museum a two-line letter: “Nothing new.” Then she spent an hour fearing they wouldn’t believe her, then that they would.",
+          "lead": "Vida stays."
+        },
+        {
+          "t": "“I say “nothing new” and I’m not entirely lying. Cats are old. I didn’t say how old this one is.”",
+          "lead": "Vida on the page.",
+          "who": "Vida"
+        },
+        {
+          "t": "“One year, Vida.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "In the mornings Crumb still pushes a paw into your cap, which now has a hole and takes exactly one toe.",
+          "lead": "An old habit.",
+          "if": {
+            "pick": "s1_kapa"
+          }
+        },
+        {
+          "t": "“Go ahead, Crumb.”",
+          "lead": "What you say.",
+          "who": "Ti",
+          "if": {
+            "pick": "s1_kapa"
+          }
+        },
+        {
+          "t": "The sweater is hers now. She lies on it, and you don’t ask for it back, because it has no sleeves left.",
+          "lead": "An old habit.",
+          "if": {
+            "pick": "s1_dzemper"
+          }
+        },
+        {
+          "t": "“Go ahead, Crumb.”",
+          "lead": "What you say.",
+          "who": "Ti",
+          "if": {
+            "pick": "s1_dzemper"
+          }
+        },
+        {
+          "t": "You don’t take the tool pail back. Crumb stuck her muzzle in it once too often and now it is her pail.",
+          "lead": "An old habit.",
+          "if": {
+            "pick": "s1_kanta"
+          }
+        },
+        {
+          "t": "“Go ahead, Crumb.”",
+          "lead": "What you say.",
+          "who": "Ti",
+          "if": {
+            "pick": "s1_kanta"
+          }
+        },
+        {
+          "t": "Gvozden has written “Regulations on the Same Sentence” in eleven items. He falls asleep on the third and finishes the other eight in his sleep.",
+          "lead": "Gvozden writes."
+        },
+        {
+          "t": "When Crumb sneezes for three days, nobody knows what to do. Vida leafs through her notebooks, and all the cats in them are small. Koviljka cooks soup. You sit up with her at night counting her breaths.",
+          "lead": "What is missing."
+        },
+        {
+          "t": "“Breathe, Crumb.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "On the fourth day she eats two pots of soup and purrs so hard that the whole street falls asleep. Koviljka says it was an ordinary cold and she knew it from the start.",
+          "lead": "The fourth day."
+        },
+        {
+          "t": "“And you, Boško?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“I didn’t tell anybody. Except a visitor from the valley, but he thought she was a dog, and I didn’t correct him.”",
+          "lead": "Boško on the secret.",
+          "who": "Boško"
+        }
+      ],
+      "next": "kraj_b2"
+    },
+    "kraj_b2": {
+      "chapter": "c5",
+      "img": "treca-klupa",
+      "paragraphs": [
+        {
+          "t": "In May you build a third bench: out of thick beams, low and wide, so Crumb can lay her whole head on it. Gvozden wants to know by what rule this is a bench.",
+          "lead": "The third bench."
+        },
+        {
+          "t": "“By mine.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“I’m entering it: “Bench number three, purpose: head.” And for the record, I always maintained there was one.”",
+          "lead": "Gvozden gives in.",
+          "who": "Gvozden"
+        },
+        {
+          "t": "“You always did, Gvozden.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Relja keeps the Missing Page in a drawer under his socks. On it are the spots, the paw and the dates from the school door frame. He says he will show it to someone when he grows up.",
+          "lead": "Relja’s notebook."
+        },
+        {
+          "t": "“Who will you show it to, Relja?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“Somebody who won’t make a form out of it right away.”",
+          "lead": "Relja thinks it over.",
+          "who": "Relja"
+        },
+        {
+          "t": "“I gave the first cheese. That’s known. The rest isn’t.”",
+          "lead": "Koviljka on the cheese.",
+          "who": "Koviljka",
+          "if": {
+            "pick": "s2_sir"
+          }
+        },
+        {
+          "t": "“You gave the milk, but I brought the deeper saucer. Write that down too.”",
+          "lead": "Koviljka on the milk.",
+          "who": "Koviljka",
+          "if": {
+            "pick": "s2_mleko"
+          }
+        },
+        {
+          "t": "“The bean recipe stays between us. It’s the one thing in this village nobody knows.”",
+          "lead": "Koviljka on the beans.",
+          "who": "Koviljka",
+          "if": {
+            "pick": "s2_pasulj"
+          }
+        },
+        {
+          "t": "“Agreed. Not even Gvozden.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "At dusk a deep purr comes down from the mountain, less and less often. Crumb pricks up her ears, listens a long while and lays her head on the third bench. The hens start talking again.",
+          "lead": "Dusk."
+        }
+      ],
+      "end": "b"
+    },
+    "kraj_c1": {
+      "chapter": "c5",
+      "showChapter": true,
+      "img": "planina",
+      "paragraphs": [
+        {
+          "t": "Crumb gets up on her own, before you have decided anything, and sets off up the upper path. After a few steps she stops, turns and waits. You get up.",
+          "lead": "Crumb rises.",
+          "if": {
+            "pick": "s11_sama"
+          }
+        },
+        {
+          "t": "The snow is up to your knees, and Crumb goes ahead, breaking a trail. Above you the pale ring spans the whole sky, and the spots on her flanks shimmer in the same rhythm as the purr from the summit.",
+          "lead": "The upper path."
+        },
+        {
+          "t": "“The cape! Take the cape, for goats! Don’t look at me like that, just take it and bring it back!”",
+          "lead": "Koviljka calls after you.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“I’ll bring it back, Koviljka.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Below, the windows burn, tiny as sparks. There are two benches on the square, and on one of them Vida holds a lamp and does not move.",
+          "lead": "The village stays below."
+        },
+        {
+          "t": "Beyond the last rock lies something so large that at first you see it as a hill. Then the hill opens its eyes. The spots on it shimmer slowly, as if the whole slope were remembering something.",
+          "lead": "The mother."
+        },
+        {
+          "t": "“Here she is. I’m bringing her back.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "Crumb burrows under her mother’s chin and purrs, small for the first time in many months. The mother does not look at you. Then she does, after all, and you lower your eyes.",
+          "lead": "Two muzzles."
+        },
+        {
+          "t": "You walk back alone, down a trail the blizzard is already wiping out. The second blizzard starts as you reach the gate. On the square Koviljka sits pretending not to wait.",
+          "lead": "The way back."
+        },
+        {
+          "t": "“Where’s my cape?”",
+          "lead": "Koviljka asks.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "“Up there. With her.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        }
+      ],
+      "next": "kraj_c2"
+    },
+    "kraj_c2": {
+      "chapter": "c5",
+      "img": "jarak",
+      "paragraphs": [
+        {
+          "t": "Spring. After the rain you carry a board for Koviljka’s fence and stop by that same ditch. The water is brown, the grass bluish, and there is nothing in it.",
+          "lead": "Spring in the ditch."
+        },
+        {
+          "t": "“Nothing there. I know.”",
+          "lead": "What you say.",
+          "who": "Ti",
+          "if": {
+            "pick": "s1_kapa"
+          }
+        },
+        {
+          "t": "The cap hangs by the door, and no one pushes a paw into it. You still don’t wear it.",
+          "lead": "An old habit.",
+          "if": {
+            "pick": "s1_kapa"
+          }
+        },
+        {
+          "t": "“Nothing there. I know.”",
+          "lead": "What you say.",
+          "who": "Ti",
+          "if": {
+            "pick": "s1_dzemper"
+          }
+        },
+        {
+          "t": "You don’t wash the sweater with the hairs on it. It lies on the chair by the stove, its sleeve still stretched out.",
+          "lead": "An old habit.",
+          "if": {
+            "pick": "s1_dzemper"
+          }
+        },
+        {
+          "t": "“Nothing there. I know.”",
+          "lead": "What you say.",
+          "who": "Ti",
+          "if": {
+            "pick": "s1_kanta"
+          }
+        },
+        {
+          "t": "The pail stands in its place, with the old rags. You keep your tools in another one.",
+          "lead": "An old habit.",
+          "if": {
+            "pick": "s1_kanta"
+          }
+        },
+        {
+          "t": "“Have you been measuring, Relja?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“The last line on the door frame is above the door. I didn’t rub it out. She can come back and get measured.”",
+          "lead": "Relja and the drawing.",
+          "who": "Relja"
+        },
+        {
+          "t": "“What about you, Vida?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "“I wrote the page and kept it. Let it wait, like us.”",
+          "lead": "Vida on the page.",
+          "who": "Vida"
+        },
+        {
+          "t": "“And the cheese, Koviljka?”",
+          "lead": "What you say.",
+          "who": "Ti",
+          "if": {
+            "pick": "s2_sir"
+          }
+        },
+        {
+          "t": "“The cheese is drying on the windowsill. Not for her. If she passes by, let her pass.”",
+          "lead": "Koviljka on the cheese.",
+          "who": "Koviljka",
+          "if": {
+            "pick": "s2_sir"
+          }
+        },
+        {
+          "t": "“And the saucer, Koviljka?”",
+          "lead": "What you say.",
+          "who": "Ti",
+          "if": {
+            "pick": "s2_mleko"
+          }
+        },
+        {
+          "t": "“I keep the deeper one on the doorstep. Empty. So it’s known where it is.”",
+          "lead": "Koviljka on the milk.",
+          "who": "Koviljka",
+          "if": {
+            "pick": "s2_mleko"
+          }
+        },
+        {
+          "t": "“And the beans, Koviljka?”",
+          "lead": "What you say.",
+          "who": "Ti",
+          "if": {
+            "pick": "s2_pasulj"
+          }
+        },
+        {
+          "t": "“Go on cooking those beans. Just in case, only in a bigger pot.”",
+          "lead": "Koviljka on the beans.",
+          "who": "Koviljka",
+          "if": {
+            "pick": "s2_pasulj"
+          }
+        },
+        {
+          "t": "On the road you find plate-wide prints, then trough-wide ones. They lead from the mountain to the ditch, then to the square, and stop by the benches.",
+          "lead": "Prints in the mud."
+        },
+        {
+          "t": "“Those aren’t hen tracks.”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "When you reach the square, both benches are empty, but between them there is a wide circle of warm, trodden earth. The hens are silent, and the glasses in the village hum softly.",
+          "lead": "On the square."
+        },
+        {
+          "t": "“Crumb?”",
+          "lead": "What you say.",
+          "who": "Ti"
+        },
+        {
+          "t": "From the upper grove comes a purr, and then another, deeper. Relja is already on the bench opening his notebook, and Gvozden falls asleep before he can ask for it.",
+          "lead": "The answer."
+        }
+      ],
+      "end": "c"
+    }
+  },
+  "images": {
+    "cover": {
+      "src": "img/nije-mace/cover.webp",
+      "alt": "A square with two benches and a huge cat, seen from behind, sitting between them",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "sun",
+          "x": 14.2,
+          "y": 7,
+          "r": 4,
+          "color": "fxSun"
+        },
+        {
+          "type": "glow",
+          "x": 47.5,
+          "y": 60,
+          "r": 8,
+          "color": "fxGreen",
+          "flicker": 0.15
+        },
+        {
+          "type": "dust",
+          "density": 0.25,
+          "color": "fxSun"
+        }
+      ]
+    },
+    "jarak": {
+      "src": "img/nije-mace/jarak.webp",
+      "alt": "A ditch full of water beside a mountain road after spring rain",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "sun",
+          "x": 14.8,
+          "y": 7,
+          "r": 4,
+          "color": "fxSun",
+          "rays": true
+        },
+        {
+          "type": "water",
+          "x": 53,
+          "y": 55,
+          "w": 27,
+          "h": 39,
+          "ripple": 0.3,
+          "glints": 8,
+          "exclude": [
+            [
+              56,
+              55,
+              24,
+              8
+            ],
+            [
+              61,
+              63,
+              19,
+              8
+            ],
+            [
+              67,
+              71,
+              13,
+              8
+            ],
+            [
+              74,
+              79,
+              6,
+              8
+            ],
+            [
+              53,
+              87,
+              3,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "kuhinja": {
+      "src": "img/nije-mace/kuhinja.webp",
+      "alt": "An old village kitchen: a stove with a fire and a steaming pot, a table with flowers and a window onto the mountains",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "fire",
+          "x": 23.4,
+          "y": 53.8,
+          "r": 5,
+          "w": 6.8,
+          "h": 13,
+          "color": "fxWarm"
+        },
+        {
+          "type": "smoke",
+          "x": 20.2,
+          "y": 33,
+          "w": 4
+        },
+        {
+          "type": "glow",
+          "x": 79.5,
+          "y": 24.5,
+          "r": 9,
+          "color": "fxSun",
+          "flicker": 0.03
+        }
+      ]
+    },
+    "trg": {
+      "src": "img/nije-mace/trg.webp",
+      "alt": "The square in summer: a cat as big as a sheepdog lies across the benches",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "sun",
+          "x": 14.1,
+          "y": 6.7,
+          "r": 4,
+          "color": "fxSun"
+        },
+        {
+          "type": "dust",
+          "density": 0.3,
+          "color": "fxSun"
+        }
+      ]
+    },
+    "kokosinjac": {
+      "src": "img/nije-mace/kokosinjac.webp",
+      "alt": "A henhouse with the rear half of a dog-sized cat sticking out",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "sun",
+          "x": 13.9,
+          "y": 6.2,
+          "r": 4,
+          "color": "fxSun"
+        },
+        {
+          "type": "dust",
+          "density": 0.25,
+          "color": "fxSun"
+        }
+      ]
+    },
+    "skola": {
+      "src": "img/nije-mace/skola.webp",
+      "alt": "An old schoolroom: an open book on a desk under the window, a door covered in drawn lines and shelves with globes",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 55.2,
+          "y": 29,
+          "r": 10,
+          "color": "fxSun",
+          "flicker": 0.05
+        },
+        {
+          "type": "glow",
+          "x": 16.3,
+          "y": 37,
+          "r": 3,
+          "color": "fxSun",
+          "flicker": 0.03
+        },
+        {
+          "type": "dust",
+          "density": 0.3,
+          "color": "fxSun"
+        }
+      ]
+    },
+    "ambar": {
+      "src": "img/nije-mace/ambar.webp",
+      "alt": "An old barn on a hill above the village, with a hole in its roof",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "sun",
+          "x": 15.8,
+          "y": 7.4,
+          "r": 4,
+          "color": "fxSun",
+          "rays": true
+        },
+        {
+          "type": "dust",
+          "density": 0.25,
+          "color": "fxSun"
+        }
+      ]
+    },
+    "sneg": {
+      "src": "img/nije-mace/sneg.webp",
+      "alt": "The village in first snow at dusk, a huge cat, seen from behind, sitting between two benches",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 5.8,
+          "y": 50,
+          "r": 2.5,
+          "color": "fxWarm",
+          "flicker": 0.2
+        },
+        {
+          "type": "glow",
+          "x": 20.4,
+          "y": 49.8,
+          "r": 3,
+          "color": "fxWarm",
+          "flicker": 0.2
+        },
+        {
+          "type": "glow",
+          "x": 85.3,
+          "y": 50.1,
+          "r": 2.5,
+          "color": "fxWarm",
+          "flicker": 0.2
+        },
+        {
+          "type": "glow",
+          "x": 65.3,
+          "y": 52.5,
+          "r": 1.8,
+          "color": "fxWarm",
+          "flicker": 0.2
+        },
+        {
+          "type": "glow",
+          "x": 45,
+          "y": 58,
+          "r": 7,
+          "color": "fxWarm",
+          "flicker": 0.15
+        },
+        {
+          "type": "snow",
+          "density": 0.45
+        }
+      ]
+    },
+    "planina": {
+      "src": "img/nije-mace/planina.webp",
+      "alt": "A path through deep snow between rocks leads toward a snow-covered hill; a pale ring arches across the sky",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 17.9,
+          "y": 11.9,
+          "r": 6,
+          "color": "fxCold",
+          "flicker": 0.05
+        },
+        {
+          "type": "snow",
+          "density": 0.6
+        }
+      ]
+    },
+    "treca-klupa": {
+      "src": "img/nije-mace/treca-klupa.webp",
+      "alt": "The square on a May evening: a huge cat rests her head on the new third bench",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "sun",
+          "x": 14.2,
+          "y": 7.2,
+          "r": 4,
+          "color": "fxSun"
+        },
+        {
+          "type": "dust",
+          "density": 0.25,
+          "color": "fxSun"
+        }
+      ]
+    },
+    "koviljka": {
+      "src": "img/nije-mace/koviljka.webp",
+      "alt": "Koviljka, the neighbor with the hens",
+      "kind": "portrait"
+    },
+    "bosko": {
+      "src": "img/nije-mace/bosko.webp",
+      "alt": "Boško, the village postman",
+      "kind": "portrait"
+    },
+    "relja": {
+      "src": "img/nije-mace/relja.webp",
+      "alt": "Relja, a boy with a pencil",
+      "kind": "portrait"
+    },
+    "gvozden": {
+      "src": "img/nije-mace/gvozden.webp",
+      "alt": "Gvozden, head of the village council",
+      "kind": "portrait"
+    },
+    "vida": {
+      "src": "img/nije-mace/vida.webp",
+      "alt": "Vida from the Museum",
+      "kind": "portrait"
+    },
+    "citalac-m": {
+      "src": "img/nije-mace/citalac-m.webp",
+      "alt": "A man who mends roofs",
+      "kind": "portrait"
+    },
+    "citalac-z": {
+      "src": "img/nije-mace/citalac-z.webp",
+      "alt": "A woman who mends roofs",
+      "kind": "portrait"
+    }
+  },
+  "characters": {
+    "Koviljka": {
+      "img": "koviljka"
+    },
+    "Boško": {
+      "img": "bosko"
+    },
+    "Relja": {
+      "img": "relja"
+    },
+    "Gvozden": {
+      "img": "gvozden"
+    },
+    "Vida": {
+      "img": "vida"
+    },
+    "__reader__": {
+      "who": "Ti",
+      "imgM": "citalac-m",
+      "imgF": "citalac-z"
+    }
+  }
+}
