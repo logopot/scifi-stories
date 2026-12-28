@@ -6,7 +6,7 @@ Slike su zajedničke za oba jezika. Fajlovi idu u `public/img/nije-mace/` kao `<
 
 ## Zajednički stil (mesta)
 
-Painterly science-fiction illustration, matte gouache and oil texture, a soft palette of moss green, straw yellow, warm brick and snow white, soft diffuse light (bright clear daylight by day, soft blue dusk light in sneg, clear deep-blue night light in planina), subtle film grain, warm and gently funny mood, a mountain village on a distant planet with blue-green grass, a very faint thin planetary ring crossing the whole sky from edge to edge as one wide arc, and soft double shadows. No text, no letters, no logos, no watermark, no real people, no brands, no flags.
+Painterly science-fiction illustration, matte gouache and oil texture, a soft palette of moss green, straw yellow, warm brick and snow white, soft diffuse light (bright clear daylight by day, soft blue dusk light in sneg, late evening light after sunset in planina), subtle film grain, warm and gently funny mood, a mountain village on a distant planet with blue-green grass, a very faint thin planetary ring crossing the whole sky from edge to edge as one wide arc, and soft double shadows. No text, no letters, no logos, no watermark, no real people, no brands, no flags.
 
 ## Zajednički stil (portreti)
 
@@ -62,7 +62,7 @@ Place, 16:9. The village square in the first heavy snow at dusk: two benches wit
 
 ### planina.webp
 
-Place, 16:9. A narrow mountain path in deep snow at night, climbing between rocks toward a summit, a broad pale ring arching across the whole dark-blue sky with its brightest part at about 50% from the left and 16% from the top, one trail ploughed through the snow, tiny warm village lights far below. Beside the summit, behind the last rock, a rounded snow-covered shape as big as a hill that at first glance is only a hill, but on a second look has two small rounded ears and a few very faint warm spots glowing under the snow; its eyes are closed. No other animals, no people. Path in the middle, calm darker bottom third, nothing important at the edges.
+Place, 16:9. Late evening after sunset, a last orange glow along the horizon. A narrow path trodden through deep snow climbs between dark rocks; behind the rocks rises a wide smooth snow-covered hill that looks like nothing but a hill: no face, no eyes, no snout, only two small rounded bumps on its top. A broad pale ring arches across the sky, tiny warm village lights far below. No animals, no people. Path in the middle, calm darker bottom third, nothing important at the edges. Use the sneg image as the style reference.
 
 ### treca-klupa.webp
 
@@ -110,7 +110,7 @@ A woman of about 30 who mends roofs: hair tied back loosely, open calm face, a m
 | skola | skola, jeste_mace, kraj_a1 | dovratak sa crtama, knjiga, globusi, vitrina; neutralno svetlo (leto, zima, proleće) |
 | ambar | ambar_leto, jesen, vida | kosi ambar, rupa u krovu, stub sa brazdama, selo dole; bez životinje (veličina se menja po tekstu) |
 | sneg | sneg, odluka | sneg, sumrak, osvetljeni prozori, dve klupe, ogromna Mrva između |
-| planina | kraj_c1 | staza, dubok sneg, bledi kolut; uz vrh zaobljen obris pod snegom (majka), zatvorenih očiju |
+| planina | kraj_c1 | kasno veče posle zalaska; uska staza u dubokom snegu između tamnih stena; iza njih široko glatko brdo koje izgleda samo kao brdo (bez lica, očiju i njuške, dve male zaobljene izbočine na vrhu); prsten na nebu; bez životinja i ljudi; rađeno sa slikom sneg kao uzorom |
 | treca-klupa | kraj_b2 | treća klupa, niska i široka, Mrva drži celu glavu na njoj; majsko veče |
 
 ## Efekti (plan; koordinate su probne, u % slike, proveriti na pravim slikama)
@@ -125,31 +125,31 @@ A woman of about 30 who mends roofs: hair tied back loosely, open calm face, a m
 | skola | mek sjaj prozora (62,30); prašina |
 | ambar | sunce sa zracima (30,20); prašina |
 | sneg | dva prozora (31,38), (69,36); svetlucanje pega (50,46); sneg |
-| planina | sjaj koluta (50,16); sneg |
+| planina | blag sjaj prstena (17.9,11.9); sneg |
 | treca-klupa | sunce (32,18); prašina |
 
 Položaje fiksiraju rečenice „at about X% from the left and Y% from the top“ u promptovima. Boje su tokeni teme (`fxSun`, `fxWarm`, `fxCold`, `fxGreen`).
 
 ## Fajlovi
 
-| id | fajl | odnos |
-| --- | --- | --- |
-| cover | cover.webp | 16:9 |
-| jarak | jarak.webp | 16:9 |
-| kuhinja | kuhinja.webp | 16:9 |
-| trg | trg.webp | 16:9 |
-| kokosinjac | kokosinjac.webp | 16:9 |
-| skola | skola.webp | 16:9 |
-| ambar | ambar.webp | 16:9 |
-| sneg | sneg.webp | 16:9 |
-| planina | planina.webp | 16:9 |
-| treca-klupa | treca-klupa.webp | 16:9 |
-| koviljka | koviljka.webp | 3:4 |
-| bosko | bosko.webp | 3:4 |
-| relja | relja.webp | 3:4 |
-| gvozden | gvozden.webp | 3:4 |
-| vida | vida.webp | 3:4 |
-| citalac-m | citalac-m.webp | 3:4 |
-| citalac-z | citalac-z.webp | 3:4 |
+| id | fajl | odnos | rađeno sa uzorom |
+| --- | --- | --- | --- |
+| cover | cover.webp | 16:9 |  |
+| jarak | jarak.webp | 16:9 |  |
+| kuhinja | kuhinja.webp | 16:9 | cover |
+| trg | trg.webp | 16:9 |  |
+| kokosinjac | kokosinjac.webp | 16:9 |  |
+| skola | skola.webp | 16:9 | cover |
+| ambar | ambar.webp | 16:9 |  |
+| sneg | sneg.webp | 16:9 |  |
+| planina | planina.webp | 16:9 | sneg |
+| treca-klupa | treca-klupa.webp | 16:9 |  |
+| koviljka | koviljka.webp | 3:4 |  |
+| bosko | bosko.webp | 3:4 |  |
+| relja | relja.webp | 3:4 |  |
+| gvozden | gvozden.webp | 3:4 |  |
+| vida | vida.webp | 3:4 |  |
+| citalac-m | citalac-m.webp | 3:4 |  |
+| citalac-z | citalac-z.webp | 3:4 |  |
 
 Likovi bez portreta: nema (svi koji govore su ljudi). Muzej je ustanova koja nikad ne govori.

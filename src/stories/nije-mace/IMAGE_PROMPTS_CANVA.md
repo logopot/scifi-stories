@@ -1,6 +1,6 @@
 # Prompts za Canvu: „Nije mače“
 
-Svaki prompt je potpun. Prvo napravi cover i koristi ga kao referentnu sliku za ostale. Sačuvaj pod navedenim imenom (jpg ili png), pa pokreni `npm run images -- nije-mace`.
+Svaki prompt je potpun. Prvo napravi cover i koristi ga kao referentnu sliku za ostale. Sačuvaj pod navedenim imenom (jpg ili png), pa pokreni `npm run images -- nije-mace`. Slika planina se radi sa slikom sneg kao uzorom.
 
 ## 1. cover.webp (16:9)
 
@@ -36,7 +36,7 @@ Painterly science-fiction illustration, matte gouache and oil texture, a soft pa
 
 ## 9. planina.webp (16:9)
 
-Painterly science-fiction illustration, matte gouache and oil texture, a soft palette of moss green, straw yellow, warm brick and snow white, clear deep-blue night light, subtle film grain, warm and gently funny mood, a mountain village on a distant planet with blue-green grass, a very faint thin planetary ring crossing the whole sky from edge to edge as one wide arc, and soft double shadows. No text, no letters, no logos, no watermark, no real people, no brands, no flags. Place, 16:9. A narrow mountain path in deep snow at night, climbing between rocks toward a summit, a broad pale ring arching across the whole dark-blue sky with its brightest part at about 50% from the left and 16% from the top, one trail ploughed through the snow, tiny warm village lights far below. Beside the summit, behind the last rock, a rounded snow-covered shape as big as a hill that at first glance is only a hill, but on a second look has two small rounded ears and a few very faint warm spots glowing under the snow; its eyes are closed. No other animals, no people. Path in the middle, calm darker bottom third, nothing important at the edges.
+Painterly science-fiction illustration, matte gouache and oil texture, a soft palette of moss green, straw yellow, warm brick and snow white, late evening light after sunset, subtle film grain, warm and gently funny mood, a mountain village on a distant planet with blue-green grass, a very faint thin planetary ring crossing the whole sky from edge to edge as one wide arc, and soft double shadows. No text, no letters, no logos, no watermark, no real people, no brands, no flags. Place, 16:9. Late evening after sunset, a last orange glow along the horizon. A narrow path trodden through deep snow climbs between dark rocks; behind the rocks rises a wide smooth snow-covered hill that looks like nothing but a hill: no face, no eyes, no snout, only two small rounded bumps on its top. A broad pale ring arches across the sky, tiny warm village lights far below. No animals, no people. Path in the middle, calm darker bottom third, nothing important at the edges. Use the sneg image as the style reference.
 
 ## 10. koviljka.webp (3:4)
 
