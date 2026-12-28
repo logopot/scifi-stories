@@ -9,7 +9,7 @@ Ton: topao i smešan.
 Mašina: nema.
 
 **Naslov:** Nije mače
-**Tagline (registar, bez rodnih varijanti):** U selu sa dve klupe raste mače koje ne stoji ni u jednoj knjizi.
+**Tagline (registar, bez rodnih varijanti):** Mače iz jarka raste i raste, a do zime više ne može da prođe kroz vrata.
 **Opis (3 pasusa):** u `story.json`.
 
 ## Razlika od ranijih priča
