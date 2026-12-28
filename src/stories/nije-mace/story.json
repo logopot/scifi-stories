@@ -917,6 +917,48 @@
       "img": "ambar",
       "paragraphs": [
         {
+          "t": "Od onog večera cokćeš čim ućute kokoške. Mrva dolazi, ali svaki put sporije, sa jednim uhom još okrenutim gore.",
+          "lead": "Coktanje u sumrak.",
+          "if": {
+            "pick": "s5_zovni"
+          }
+        },
+        {
+          "t": "Od onog večera slušaš s njom. Sada predenje s planine prepoznaš po tome što ti zazuje zubi.",
+          "lead": "Slušanje u sumrak.",
+          "if": {
+            "pick": "s5_slusaj"
+          }
+        },
+        {
+          "t": "Relja je tvoje bojice istrošio do patrljaka, najviše zelenu i žutu. Sada crta planinu sa ušima.",
+          "lead": "Reljine bojice.",
+          "if": {
+            "pick": "s5_boja"
+          }
+        },
+        {
+          "t": "Precrtana šapa visi na školskom zidu. Relja je svake nedelje obvodi ponovo, i svake nedelje mu ponestane papira.",
+          "lead": "Šapa na zidu.",
+          "if": {
+            "pick": "s5_sapa"
+          }
+        },
+        {
+          "t": "Od onog večera u sumrak sedite zajedno. Mrva sluša planinu, a ti slušaš Mrvu.",
+          "lead": "Vas dvoje u sumrak.",
+          "if": {
+            "pick": "s5_sedni"
+          }
+        },
+        {
+          "t": "Coktanje i dalje pali, ali Mrva sada dvaput pogleda gore pre nego što legne kraj tebe.",
+          "lead": "Coktanje još pali.",
+          "if": {
+            "pick": "s5_zovni2"
+          }
+        },
+        {
           "t": "Kapija prema gornjem putu ostala je zatvorena, ali Mrva je preskače svake večeri, pa se vraća i gleda te kao da si ti to smislio.",
           "tf": "Kapija prema gornjem putu ostala je zatvorena, ali Mrva je preskače svake večeri, pa se vraća i gleda te kao da si ti to smislila.",
           "lead": "Gledaš gornju stranu.",

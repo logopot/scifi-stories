@@ -909,6 +909,48 @@
       "img": "ambar",
       "paragraphs": [
         {
+          "t": "Since that evening you click whenever the hens fall silent. Crumb comes, but more slowly each time, one ear still turned uphill.",
+          "lead": "Clicking at dusk.",
+          "if": {
+            "pick": "s5_zovni"
+          }
+        },
+        {
+          "t": "You have listened with her ever since. By now you know the purr from the mountain because it makes your teeth buzz.",
+          "lead": "Listening at dusk.",
+          "if": {
+            "pick": "s5_slusaj"
+          }
+        },
+        {
+          "t": "Relja has worn your pencils down to stubs, the green and yellow most. Now he draws the mountain with ears.",
+          "lead": "Relja’s pencils.",
+          "if": {
+            "pick": "s5_boja"
+          }
+        },
+        {
+          "t": "The traced paw hangs on the school wall. Every week Relja traces it again, and every week he runs out of paper.",
+          "lead": "A paw on the wall.",
+          "if": {
+            "pick": "s5_sapa"
+          }
+        },
+        {
+          "t": "You have sat together at dusk ever since. Crumb listens to the mountain, and you listen to Crumb.",
+          "lead": "The two of you at dusk.",
+          "if": {
+            "pick": "s5_sedni"
+          }
+        },
+        {
+          "t": "The clicking still works, but now Crumb looks up twice before she lies down beside you.",
+          "lead": "The click still works.",
+          "if": {
+            "pick": "s5_zovni2"
+          }
+        },
+        {
           "t": "The gate to the upper path has stayed shut, but Crumb jumps it every evening, then comes back and looks at you as if it were your idea.",
           "lead": "You watch the upper side.",
           "if": {
