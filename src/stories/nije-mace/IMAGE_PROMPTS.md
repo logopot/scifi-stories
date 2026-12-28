@@ -6,7 +6,7 @@ Slike su zajedničke za oba jezika. Fajlovi idu u `public/img/nije-mace/` kao `<
 
 ## Zajednički stil (mesta)
 
-Painterly science-fiction illustration, matte gouache and oil texture, a soft palette of moss green, straw yellow, warm brick and snow white, bright clear daylight and soft diffuse light, subtle film grain, warm and gently funny mood, a mountain village on a distant planet with blue-green grass, a very faint pale ring arching across the sky and soft double shadows. No text, no letters, no logos, no watermark, no real people, no brands, no flags.
+Painterly science-fiction illustration, matte gouache and oil texture, a soft palette of moss green, straw yellow, warm brick and snow white, soft diffuse light (bright clear daylight by day, soft blue dusk light in sneg, clear deep-blue night light in planina), subtle film grain, warm and gently funny mood, a mountain village on a distant planet with blue-green grass, a very faint thin planetary ring crossing the whole sky from edge to edge as one wide arc, and soft double shadows. No text, no letters, no logos, no watermark, no real people, no brands, no flags.
 
 ## Zajednički stil (portreti)
 
@@ -14,7 +14,7 @@ Painterly bust portrait, matte gouache and oil texture, soft palette of moss gre
 
 ## Stalni opis Mrve
 
-„Crumb, a friendly round-headed wild kitten with a kitten's proportions (big head, small rounded button-like ears, oversized paws, thick short tail), dense gray-green fur with soft pale round spots“ (ponavlja se doslovno u svakom promptu gde se vidi; uz njega uvek veličina prema poznatom predmetu i boja pega po godišnjem dobu: proleće sivozelena sa bledim pegama, leto bledožute, jesen boja opeke, zima duboka opeka sa svetlucanjem).
+„Crumb, a real living wild kitten, unmistakably feline in body and posture, not a toy and not a bear (cat muzzle, long whiskers, big head, small rounded ears, oversized paws, thick short furry tail), long fluffy gray-green fur with irregular soft pale spots like a snow leopard cub“ (ponavlja se doslovno u svakom promptu gde se vidi; uz njega uvek veličina prema poznatom predmetu i boja pega po godišnjem dobu: proleće sivozelena sa bledim pegama, leto bledožute, jesen boja opeke, zima duboka opeka sa svetlucanjem).
 
 ## Plan veličine
 
@@ -24,13 +24,13 @@ Painterly bust portrait, matte gouache and oil texture, soft palette of moss gre
 | leto | ovčarski pas | trg, kokosinjac |
 | jesen | tele | nigde (samo tekst) |
 | zima | veća od konja, leži | sneg |
-| sledeće proleće | veća od konja | cover (kraj b i a) |
+| sledeće proleće | veća od konja | cover (kraj a i b), treca-klupa (kraj b) |
 
 ## Slike mesta (16:9, 1680×944)
 
 ### cover.webp
 
-Cover, 16:9 (1680x944). The village square seen in early summer: two old wooden benches, and between them, seen from behind, one enormous Crumb, a friendly round-headed wild kitten with a kitten's proportions (big head, small rounded button-like ears, oversized paws, thick short tail), dense gray-green fur with soft pale round spots, the spots warm yellow-brick and faintly glowing; sitting, its back is twice as tall as a bench. Low stone and timber houses with patched roofs around, mountains behind. The animal sits in the middle third of the frame, its head at about 50% from the left and 35% from the top. Morning sun at about 30% from the left and 18% from the top. Calm darker bottom third of cobblestones and shadow, nothing important at the left and right edges.
+Cover, 16:9 (1680x944). The village square seen in early summer: two old wooden benches, and between them, seen from behind, one enormous Crumb, a real living wild kitten, unmistakably feline in body and posture, not a toy and not a bear (cat muzzle, long whiskers, big head, small rounded ears, oversized paws, thick short furry tail), long fluffy gray-green fur with irregular soft pale spots like a snow leopard cub, the spots warm yellow-brick and faintly glowing; sitting the way a cat sits, haunches on the ground, front paws together, tail curled around, head turned slightly to one side so that one cheek and the whiskers are visible; its back is twice as tall as a bench. Low stone and timber houses with patched roofs around, mountains behind. The animal sits in the middle third of the frame, its head at about 50% from the left and 35% from the top. Morning sun at about 30% from the left and 18% from the top. Calm darker bottom third of cobblestones and shadow, nothing important at the left and right edges.
 
 ### jarak.webp
 
@@ -42,11 +42,11 @@ Place, 16:9. A small old village kitchen: a lit cast-iron stove with a clearly v
 
 ### trg.webp
 
-Place, 16:9. The village square at summer noon: two old wooden benches, and lying across one whole bench and half of the other a Crumb, a friendly round-headed wild kitten with a kitten's proportions (big head, small rounded button-like ears, oversized paws, thick short tail), dense gray-green fur with soft pale round spots, the size of a large sheepdog, spots turned pale yellow; a small stone fountain, patched roofs, mountains. The animal in the upper-middle, sun at about 66% from the left and 14% from the top, double shadows, calm darker bottom third of cobblestones, no people, nothing important at the edges.
+Place, 16:9. The village square at summer noon: two old wooden benches, and lying across one whole bench and half of the other a Crumb, a real living wild kitten, unmistakably feline in body and posture, not a toy and not a bear (cat muzzle, long whiskers, big head, small rounded ears, oversized paws, thick short furry tail), long fluffy gray-green fur with irregular soft pale spots like a snow leopard cub, the size of a large sheepdog, spots turned pale yellow; a small stone fountain, patched roofs, mountains. The animal in the upper-middle, sun at about 66% from the left and 14% from the top, double shadows, calm darker bottom third of cobblestones, no people, nothing important at the edges.
 
 ### kokosinjac.webp
 
-Place, 16:9. A small wooden henhouse with a patched roof in a yard in summer: the front half of a Crumb, a friendly round-headed wild kitten with a kitten's proportions (big head, small rounded button-like ears, oversized paws, thick short tail), dense gray-green fur with soft pale round spots, the size of a large dog, is inside the henhouse and its back half with the tail sticks out onto the trampled ground; a few hens keep their distance, a tiny wooden bench beside the henhouse, a feeding trough. Sun low at about 33% from the left and 18% from the top. Subject in the upper-middle, calm darker bottom third, no people, nothing at the edges.
+Place, 16:9. A small wooden henhouse with a patched roof in a yard in summer: the front half of a Crumb, a real living wild kitten, unmistakably feline in body and posture, not a toy and not a bear (cat muzzle, long whiskers, big head, small rounded ears, oversized paws, thick short furry tail), long fluffy gray-green fur with irregular soft pale spots like a snow leopard cub, the size of a large dog, is inside the henhouse and its back half with the tail sticks out onto the trampled ground; a few hens keep their distance, a tiny wooden bench beside the henhouse, a feeding trough. Sun low at about 33% from the left and 18% from the top. Subject in the upper-middle, calm darker bottom third, no people, nothing at the edges.
 
 ### skola.webp
 
@@ -58,11 +58,15 @@ Place, 16:9. An old leaning wooden barn on a hill at the end of summer turning i
 
 ### sneg.webp
 
-Place, 16:9. The village square in the first heavy snow at dusk: two benches with caps of snow, and lying between them an enormous Crumb, a friendly round-headed wild kitten with a kitten's proportions (big head, small rounded button-like ears, oversized paws, thick short tail), dense gray-green fur with soft pale round spots, bigger than a horse, spots turned deep brick and softly shimmering, snow melting on its fur in a faint steam; warm lit windows at about 31% from the left and 38% from the top and at about 69% from the left and 36% from the top. Animal in the middle, about 46% from the top, calm darker bottom third of blue snow, no people, nothing at the edges.
+Place, 16:9. The village square in the first heavy snow at dusk: two benches with caps of snow, and lying between them an enormous Crumb, a real living wild kitten, unmistakably feline in body and posture, not a toy and not a bear (cat muzzle, long whiskers, big head, small rounded ears, oversized paws, thick short furry tail), long fluffy gray-green fur with irregular soft pale spots like a snow leopard cub, bigger than a horse, spots turned deep brick and softly shimmering, snow melting on its fur in a faint steam; warm lit windows at about 31% from the left and 38% from the top and at about 69% from the left and 36% from the top. Animal in the middle, about 46% from the top, calm darker bottom third of blue snow, no people, nothing at the edges.
 
 ### planina.webp
 
-Place, 16:9. A narrow mountain path in deep snow at night, climbing between rocks toward a summit, a broad pale ring arching across the whole dark-blue sky with its brightest part at about 50% from the left and 16% from the top, one trail ploughed through the snow, tiny warm village lights far below; no animals, no people. Path in the middle, calm darker bottom third, nothing important at the edges.
+Place, 16:9. A narrow mountain path in deep snow at night, climbing between rocks toward a summit, a broad pale ring arching across the whole dark-blue sky with its brightest part at about 50% from the left and 16% from the top, one trail ploughed through the snow, tiny warm village lights far below. Beside the summit, behind the last rock, a rounded snow-covered shape as big as a hill that at first glance is only a hill, but on a second look has two small rounded ears and a few very faint warm spots glowing under the snow; its eyes are closed. No other animals, no people. Path in the middle, calm darker bottom third, nothing important at the edges.
+
+### treca-klupa.webp
+
+Place, 16:9. The village square on a clear May evening: two old wooden benches and, beside them, a third brand new one made of thick pale beams, very low and very wide. An enormous Crumb, a real living wild kitten, unmistakably feline in body and posture, not a toy and not a bear (cat muzzle, long whiskers, big head, small rounded ears, oversized paws, thick short furry tail), long fluffy gray-green fur with irregular soft pale spots like a snow leopard cub, bigger than a horse, the spots pale yellow, lies on the ground behind the new bench with its whole head resting on it like on a pillow, eyes half closed, ears turned toward the mountains. Low sun at about 32% from the left and 18% from the top. The head on the bench at about 52% from the left and 45% from the top, calm darker bottom third of cobblestones, no people, nothing important at the left and right edges.
 
 ## Portreti (3:4, 900×1200)
 
@@ -98,7 +102,7 @@ A woman of about 30 who mends roofs: hair tied back loosely, open calm face, a m
 
 | Slika | Čvorovi | Šta tekst kaže |
 | --- | --- | --- |
-| cover | kraj_a2, kraj_b1, kraj_b2 | velika mačka s leđa između dve klupe (kraj a i b) |
+| cover | kraj_a2, kraj_b1 (i kartica, početni ekran) | velika mačka s leđa između dve klupe (kraj a i b) |
 | jarak | jarak, kraj_c2 | jarak posle kiše, daska, voda; bez mačeta (ista slika služi i za praznu jamu na kraju) |
 | kuhinja | kuhinja, papuca | peć, sto, dve stolice, ormar sa čašama; bez životinje |
 | trg | trg | leto, dve klupe, Mrva velika kao pas preko jedne i pola druge |
@@ -106,7 +110,8 @@ A woman of about 30 who mends roofs: hair tied back loosely, open calm face, a m
 | skola | skola, jeste_mace, kraj_a1 | dovratak sa crtama, knjiga, globusi, vitrina; neutralno svetlo (leto, zima, proleće) |
 | ambar | ambar_leto, jesen, vida | kosi ambar, rupa u krovu, stub sa brazdama, selo dole; bez životinje (veličina se menja po tekstu) |
 | sneg | sneg, odluka | sneg, sumrak, osvetljeni prozori, dve klupe, ogromna Mrva između |
-| planina | kraj_c1 | staza, dubok sneg, bledi kolut; bez životinja (majka se pojavljuje tek u tekstu) |
+| planina | kraj_c1 | staza, dubok sneg, bledi kolut; uz vrh zaobljen obris pod snegom (majka), zatvorenih očiju |
+| treca-klupa | kraj_b2 | treća klupa, niska i široka, Mrva drži celu glavu na njoj; majsko veče |
 
 ## Efekti (plan; koordinate su probne, u % slike, proveriti na pravim slikama)
 
@@ -121,6 +126,7 @@ A woman of about 30 who mends roofs: hair tied back loosely, open calm face, a m
 | ambar | sunce sa zracima (30,20); prašina |
 | sneg | dva prozora (31,38), (69,36); svetlucanje pega (50,46); sneg |
 | planina | sjaj koluta (50,16); sneg |
+| treca-klupa | sunce (32,18); prašina |
 
 Položaje fiksiraju rečenice „at about X% from the left and Y% from the top“ u promptovima. Boje su tokeni teme (`fxSun`, `fxWarm`, `fxCold`, `fxGreen`).
 
@@ -137,6 +143,7 @@ Položaje fiksiraju rečenice „at about X% from the left and Y% from the top�
 | ambar | ambar.webp | 16:9 |
 | sneg | sneg.webp | 16:9 |
 | planina | planina.webp | 16:9 |
+| treca-klupa | treca-klupa.webp | 16:9 |
 | koviljka | koviljka.webp | 3:4 |
 | bosko | bosko.webp | 3:4 |
 | relja | relja.webp | 3:4 |

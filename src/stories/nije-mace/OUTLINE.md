@@ -24,7 +24,7 @@ Težine: trg (koka b1, skola a1, ambar c1); jesen (istina a2, mačka b2, hlebnja
 | kraj_a1 | skola |
 | kraj_a2 | cover |
 | kraj_b1 | cover |
-| kraj_b2 | cover |
+| kraj_b2 | treca-klupa |
 | kraj_c1 | planina |
 | kraj_c2 | jarak |
 

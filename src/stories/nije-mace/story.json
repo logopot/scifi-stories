@@ -142,12 +142,12 @@
           "who": "Ti"
         },
         {
-          "t": "„Mače. Lepo. Naše mačke se ne mačiće u jarku, ali dobro, ko sam ja da savetujem mačke.“",
+          "t": "„Mače. Lepo. Naše mačke se ne mace u jarku, ali dobro, ko sam ja da savetujem mačke.“",
           "lead": "Boško je zadovoljan.",
           "who": "Boško"
         },
         {
-          "t": "„Mačke se ne mačiće u jarku. Ova je izgleda izuzetak.“",
+          "t": "„Mačke se ne mace u jarku. Ova je izgleda izuzetak.“",
           "lead": "Šta kažeš.",
           "who": "Ti"
         },
@@ -677,7 +677,7 @@
           "who": "Ti"
         },
         {
-          "t": "„Bošku najmanje. On bi to pričao tri sela, i to tiho, da svako čuje.“",
+          "t": "„Bošku najmanje. On bi to ispričao u tri sela, i to tiho, da svako čuje.“",
           "lead": "Koviljka se smeje.",
           "who": "Koviljka"
         },
@@ -924,7 +924,7 @@
           }
         },
         {
-          "t": "Od onog večera slušaš s njom. Sada predenje s planine prepoznaš po tome što ti zazuje zubi.",
+          "t": "Od onog večera slušaš s njom. Sada predenje s planine prepoznaješ po tome što ti zazuje zubi.",
           "lead": "Slušanje u sumrak.",
           "if": {
             "pick": "s5_slusaj"
@@ -1128,7 +1128,7 @@
           "who": "Relja"
         },
         {
-          "t": "Mrva leži i leniva liže šapu, veliku kao tvoj tanjir. Obrazac leži na bali sena, a olovka ti je već u ruci, jer svi nekako gledaju u tebe.",
+          "t": "Mrva leži i lenjo liže šapu, veliku kao tvoj tanjir. Obrazac leži na bali sena, a olovka ti je već u ruci, jer svi nekako gledaju u tebe.",
           "lead": "Olovka u ruci."
         },
         {
@@ -1501,7 +1501,7 @@
           "who": "Ti"
         },
         {
-          "t": "Niko se ne smeje. Koviljka otvara usta i zatvara ih. Relju olovka pada na pod i kotrlja se dugo, do samog zida.",
+          "t": "Niko se ne smeje. Koviljka otvara usta i zatvara ih. Relji olovka pada na pod i kotrlja se dugo, do samog zida.",
           "lead": "Tišina u učionici."
         },
         {
@@ -1799,7 +1799,7 @@
       "img": "cover",
       "paragraphs": [
         {
-          "t": "Na leto stižu prvi gosti, učtivi i tihi, i sedaju na obe klupe. Gvozden im deli pravilnik: „Sa Mrvom se ne pipa bez dozvole.“ Sam zaspi na tački tri.",
+          "t": "Na leto stižu prvi gosti, učtivi i tihi, i sedaju na obe klupe. Gvozden im deli pravilnik: „Mrva se ne pipa bez dozvole.“ Sam zaspi na tački tri.",
           "lead": "Prvi gosti."
         },
         {
@@ -1822,7 +1822,7 @@
           "who": "Ti"
         },
         {
-          "t": "Na školskom dovratku sada ima dvanaest crta olovkom. Poslednja je na stropu, a iznad nje Relja je nacrtao mali krug, kao dve senke jedna preko druge.",
+          "t": "Na školskom dovratku sada ima dvanaest crta olovkom. Poslednja je na plafonu, a iznad nje Relja je nacrtao mali krug, kao dve senke jedna preko druge.",
           "lead": "Merenje."
         },
         {
@@ -1966,6 +1966,7 @@
     },
     "kraj_b2": {
       "chapter": "c5",
+      "img": "treca-klupa",
       "paragraphs": [
         {
           "t": "U maju praviš treću klupu: od debelih greda, nisku i široku, da Mrva može na nju da položi celu glavu. Gvozden hoće da zna po kom je pravilu to klupa.",
@@ -2447,6 +2448,25 @@
         {
           "type": "snow",
           "density": 0.6
+        }
+      ]
+    },
+    "treca-klupa": {
+      "src": "img/nije-mace/treca-klupa.webp",
+      "alt": "Trg u majsko veče: ogromna mačka odmara glavu na novoj, trećoj klupi",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "sun",
+          "x": 32,
+          "y": 18,
+          "r": 6,
+          "color": "fxSun"
+        },
+        {
+          "type": "dust",
+          "density": 0.25,
+          "color": "fxSun"
         }
       ]
     },

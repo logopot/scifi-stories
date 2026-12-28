@@ -1954,6 +1954,7 @@
     },
     "kraj_b2": {
       "chapter": "c5",
+      "img": "treca-klupa",
       "paragraphs": [
         {
           "t": "In May you build a third bench: out of thick beams, low and wide, so Crumb can lay her whole head on it. Gvozden wants to know by what rule this is a bench.",
@@ -2433,6 +2434,25 @@
         {
           "type": "snow",
           "density": 0.6
+        }
+      ]
+    },
+    "treca-klupa": {
+      "src": "img/nije-mace/treca-klupa.webp",
+      "alt": "The square on a May evening: a huge cat rests her head on the new third bench",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "sun",
+          "x": 32,
+          "y": 18,
+          "r": 6,
+          "color": "fxSun"
+        },
+        {
+          "type": "dust",
+          "density": 0.25,
+          "color": "fxSun"
         }
       ]
     },
