@@ -196,7 +196,15 @@ export const stories = [
     coverAlt: "Trg sa dve klupe i ogromna mačka, viđena s leđa, koja sedi između njih",
     status: "ready",
     load: () => import("./nije-mace/story.json"),
-
+    en: {
+      path: "not-a-kitten",
+      title: "Not a Kitten",
+      tagline:
+        "In a village with two benches, a kitten is growing that is not in any book.",
+      genre: "Science fiction",
+      coverAlt: "A square with two benches and a huge cat, seen from behind, sitting between them",
+      load: () => import("./nije-mace/story.en.json"),
+    },
   },
   // Rezervisana mesta (tamna i svetla tema). Za brisanje: ukloni unos ovde i temu u themes.js.
 ];

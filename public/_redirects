@@ -33,6 +33,10 @@
 /en/jedra-vise-obale/citaj  /en/higher-shore  301
 /higher-shore  /jedra-vise-obale  301
 /higher-shore/citaj  /jedra-vise-obale  301
+/en/nije-mace  /en/not-a-kitten  301
+/en/nije-mace/citaj  /en/not-a-kitten  301
+/not-a-kitten  /nije-mace  301
+/not-a-kitten/citaj  /nije-mace  301
 /en/privatnost  /en/privacy  301
 /privacy  /privatnost  301
 /en/odricanje-odgovornosti  /en/disclaimer  301
