@@ -539,6 +539,55 @@ const jedraViseObale = {
   fontHeading: fonts.ui,
 };
 
+// Nije mače: mahovina, slama, topla cigla i snežno bela; svetla tema.
+const nijeMace = {
+  name: 'nije-mace',
+  mode: 'light',
+  sky: 'twin-suns',
+  bg: '#f5f3e8',
+  bgSoft: '#e9e7d3',
+  surface: '#fdfcf5',
+  text: '#26301f',
+  textMuted: '#4c5740',
+  textFaint: '#6f7a60',
+  accent: '#c65f36',
+  accentStrong: '#9a4224',
+  onAccent: '#ffffff',
+  secondary: '#5d7a3c',
+  fxWarm: '#f3ae5c',
+  fxCold: '#d6e8ee',
+  fxSun: '#ffdc86',
+  fxGreen: '#a9d98a',
+  glowA: 'rgba(222, 180, 80, 0.45)',
+  glowB: 'rgba(110, 140, 70, 0.32)',
+  border: 'rgba(38, 48, 31, 0.2)',
+  selection: 'rgba(198, 95, 54, 0.3)',
+  focusRing: '#9a4224',
+  shadow: 'rgba(50, 40, 20, 0.45)',
+  scrim: 'rgba(28, 38, 24, 0.88)',
+  onImage: '#f9f7ec',
+  btnBg: 'transparent',
+  btnText: '#8c3a1e',
+  btnBorder: '#9a4224',
+  btnBgHover: '#9a4224',
+  btnTextHover: '#ffffff',
+  btnBorderHover: '#9a4224',
+  btnBgActive: '#7d331b',
+  btnQuietText: '#4a6130',
+  btnQuietBorder: '#5d7a3c',
+  btnQuietBgHover: '#4a6130',
+  btnQuietTextHover: '#ffffff',
+  choiceBg: 'transparent',
+  choiceBorder: 'rgba(38, 48, 31, 0.2)',
+  choiceBgSelected: '#9a4224',
+  choiceTextSelected: '#ffffff',
+  choiceDot: '#9a4224',
+  btnDisabledBg: '#e6e3d0',
+  btnDisabledText: '#7c8370',
+  fontBody: fonts.serif,
+  fontHeading: fonts.ui,
+};
+
 export const siteTheme = withLogo(siteBase);
 
 // slug priče -> tema
@@ -551,6 +600,7 @@ export const themes = {
   'zimska-ostava': withLogo(zimskaOstava),
   'ruke-na-konopcu': withLogo(rukeNaKonopcu),
   'jedra-vise-obale': withLogo(jedraViseObale),
+  'nije-mace': withLogo(nijeMace),
   'tihi-sat': withLogo(tihiSat),
   'zelena-granica': withLogo(zelenaGranica),
 };

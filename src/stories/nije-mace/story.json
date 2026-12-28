@@ -1,0 +1,2469 @@
+{
+  "meta": {
+    "title": "Nije mače",
+    "subtitle": "Interaktivna naučnofantastična priča",
+    "description": [
+      "U planinskom selu Tri Klupe, na planeti na kojoj su sve životinje stigle sa doseljenicima, svako zna da životinja koje nema u Knjizi ne postoji.",
+      "Ti krpiš krovove i ograde i od prošle godine živiš u bakinoj kući. Jednog prolećnog jutra, posle kiše, u jarku nalaziš mokro mače i nosiš ga kući da se osuši.",
+      "Oko tebe su komšinica sa kokoškama, poštar koji nikome ništa ne priča, dečak sa olovkom i predsednik veća koji voli pravila. Mače raste, a godina ide dalje."
+    ],
+    "axes": [
+      {
+        "id": "a",
+        "name": "reći: poslati pravu stranu u Muzej"
+      },
+      {
+        "id": "b",
+        "name": "zadržati: Mrva ostaje u selu uz istu malu laž"
+      },
+      {
+        "id": "c",
+        "name": "pustiti: poći s Mrvom ka drugom predenju"
+      }
+    ]
+  },
+  "ui": {
+    "next": "Dalje",
+    "finish": "Do kraja",
+    "swipe": "ili prevuci ulevo",
+    "start": {
+      "intro": [
+        "Tri Klupe je selo sa dve klupe, visoko u planini. Kiša je upravo stala, ti nosiš dasku za komšijsku ogradu, a iz jarka pored puta neko piska."
+      ],
+      "begin": "Počni",
+      "continue": "Nastavi čitanje",
+      "tip": "Svaki pasus je jedna strana. Dalje ideš dugmetom, razmakom ili strelicom →, a opcije biraš klikom ili tasterima 1–9. Priča se sama čuva. Računaj na oko 20 minuta.",
+      "genders": {
+        "m": "Muški",
+        "f": "Ženski"
+      },
+      "note": "Napredak se čuva samo u tvom pregledaču.",
+      "nameLabel": "Kako se zoveš? (možeš da ostaviš prazno)",
+      "namePlaceholder": "Tvoje ime",
+      "genderLabel": "Rod u kome se piše o tebi:",
+      "hintFound": "Prepoznato ime. Rod možeš da promeniš.",
+      "hintUnknown": "Ne prepoznajem to ime. Izaberi rod u kome ćemo pisati o tebi.",
+      "hintNeed": "Izaberi rod da bismo mogli da počnemo.",
+      "chosen": "Igraš kao:",
+      "defaults": {
+        "m": "Lazar",
+        "f": "Milica"
+      }
+    },
+    "mirror": {
+      "kicker": "Kraj",
+      "restart": "Počni ispočetka"
+    }
+  },
+  "chapters": {
+    "c1": {
+      "mark": "I",
+      "name": "Proleće"
+    },
+    "c2": {
+      "mark": "II",
+      "name": "Leto"
+    },
+    "c3": {
+      "mark": "III",
+      "name": "Jesen"
+    },
+    "c4": {
+      "mark": "IV",
+      "name": "Zima"
+    },
+    "c5": {
+      "mark": "V",
+      "name": "Opet proleće"
+    }
+  },
+  "start": "jarak",
+  "endings": {
+    "a": {
+      "title": "Strana koja nedostaje",
+      "closing": [
+        "Koviljka ostavlja kajganu na pragu i pravi se da to radi vetar."
+      ]
+    },
+    "b": {
+      "title": "Treća klupa",
+      "closing": [
+        "Na trećoj klupi ostao je topao krug, širok kao Mrvina glava."
+      ]
+    },
+    "c": {
+      "title": "Drugo predenje",
+      "closing": [
+        "Kokoške su se prve odvažile da progovore, a za njima i selo."
+      ]
+    }
+  },
+  "nodes": {
+    "jarak": {
+      "chapter": "c1",
+      "showChapter": true,
+      "img": "jarak",
+      "paragraphs": [
+        {
+          "t": "Kiša je stala pre pola sata, a ti nosiš na ramenu dasku za Koviljkinu ogradu. Iz jarka pored puta dopire tanak, uporan glas, kao da neko riba stakleni čep po flaši.",
+          "lead": "Jutro posle kiše."
+        },
+        {
+          "t": "Spuštaš dasku. U smeđoj vodi, na busenu plavičaste trave, sedi mače veličine šake. Krzno mu je sivozeleno i slepljeno, po njemu su blede pege, a uši okrugle kao dva dugmeta.",
+          "lead": "Nešto u jarku."
+        },
+        {
+          "t": "„Dobro jutro. Ti si se baš udobno namestilo.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Mače otvara usta toliko da mu se vidi celo ružičasto nepce, ali glas ne izlazi. Tek onda, s velikim zakašnjenjem, stiže piskanje.",
+          "lead": "Odgovor iz jarka."
+        },
+        {
+          "t": "„Dobro, čuo sam te. Samo polako.“",
+          "tf": "„Dobro, čula sam te. Samo polako.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Odozgo se spušta Boško, seoski poštar, na biciklu kome zvono zvoni samo na nizbrdici. Zaustavlja se nogom u blato, gleda jarak, pa tebe, pa opet jarak.",
+          "lead": "Zvono bicikla."
+        },
+        {
+          "t": "„Ja nikome ništa ne pričam, to znaš. Zato mi reci šta je to, da znam šta nikome neću ispričati.“",
+          "lead": "Boško ima pravilo.",
+          "who": "Boško"
+        },
+        {
+          "t": "„Mače.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Mače. Lepo. Naše mačke se ne mačiće u jarku, ali dobro, ko sam ja da savetujem mačke.“",
+          "lead": "Boško je zadovoljan.",
+          "who": "Boško"
+        },
+        {
+          "t": "„Mačke se ne mačiće u jarku. Ova je izgleda izuzetak.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Gaziš u vodu do članaka i podižeš ga. Ne opire se. Drhti celim telom i odmah traži najtoplije mesto koje imaš, a to si ti.",
+          "lead": "Silaziš u jarak."
+        },
+        {
+          "t": "Boško već okreće bicikl ka selu. Ima tri pisma za gornji kraj i jednu novost koju nikome neće ispričati. Zvono ne zvoni, jer put sada vodi uzbrdo.",
+          "lead": "Boško odlazi."
+        },
+        {
+          "t": "„Nemoj nikome, Boško.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Naravno da neću. Koga bi uopšte zanimalo tvoje mokro mače?“",
+          "lead": "Boško obećava.",
+          "who": "Boško"
+        },
+        {
+          "t": "Sunce probija oblake i pod tobom se crtaju dve senke, jedna oštra, druga bleda. Preko neba se pruža svetli kolut, kao svaki dan. Ti ga ne gledaš; gledaš kako mače zeva.",
+          "lead": "Dve senke na putu."
+        },
+        {
+          "t": "„Idemo kući. Imam peć.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Do bakine kuće ima nekoliko minuta hoda, a mače se trese. Imaš kapu na glavi, debeo džemper i praznu kantu za alat.",
+          "lead": "Kako ga poneti."
+        }
+      ],
+      "prompt": "Mokro je, sitno i hladno mu je.",
+      "choices": [
+        {
+          "id": "s1_kapa",
+          "text": "Skidaš kapu i umotavaš ga u nju.",
+          "next": "kuhinja"
+        },
+        {
+          "id": "s1_dzemper",
+          "text": "Stavljaš ga pod džemper, uz stomak.",
+          "next": "kuhinja"
+        },
+        {
+          "id": "s1_kanta",
+          "text": "Praviš mu gnezdo od krpa u kanti za alat.",
+          "next": "kuhinja"
+        }
+      ]
+    },
+    "kuhinja": {
+      "chapter": "c1",
+      "img": "kuhinja",
+      "paragraphs": [
+        {
+          "t": "Kod kuće ga spuštaš uz peć zajedno s kapom. Mače ne izlazi iz nje. Okrene se triput, spusti bradu na obod i gleda te kao da je kapa oduvek bila njegova.",
+          "lead": "U kapi, kod peći.",
+          "if": {
+            "pick": "s1_kapa"
+          }
+        },
+        {
+          "t": "Kod kuće otvaraš džemper, a mače se drži kandžama za vunu i ne pušta. Na kraju skidaš džemper i ostavljaš ga na stolici, sa mačetom u rukavu.",
+          "lead": "Mokar stomak.",
+          "if": {
+            "pick": "s1_dzemper"
+          }
+        },
+        {
+          "t": "Kod kuće kantu spuštaš uz peć. Mače pogleda krpe, pa kantu iznutra, pa legne tačno na tvoje čekiće i ne namerava da ih vrati.",
+          "lead": "Kanta kao krevet.",
+          "if": {
+            "pick": "s1_kanta"
+          }
+        },
+        {
+          "t": "Bakina kuhinja je mala: peć, sto, dve stolice i ormar sa čašama koje niko nije koristio od prošle zime. Vratio si se pre godinu dana, a sve još stoji gde si ga zatekao.",
+          "tf": "Bakina kuhinja je mala: peć, sto, dve stolice i ormar sa čašama koje niko nije koristio od prošle zime. Vratila si se pre godinu dana, a sve još stoji gde si ga zatekla.",
+          "lead": "Kuhinja miriše na drva."
+        },
+        {
+          "t": "„Sad da nešto pojedemo, ti i ja.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Vrata se otvaraju bez kucanja. Koviljka, komšinica od sedamdeset dve godine, ulazi sa keceljom punom jaja i pogledom koji odmah nalazi sve što nije na svom mestu.",
+          "lead": "Koviljka na vratima."
+        },
+        {
+          "t": "„Daska ti leži nasred puta. Preko nje je prošao Gvozdenov pas i sad misli da je to njegova daska.“",
+          "lead": "Koviljka pita za dasku.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Sad ću. Imao sam gosta.“",
+          "tf": "„Sad ću. Imala sam gosta.“",
+          "lead": "Objašnjenje.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Kakvog gosta. To je mače. Mače nije gost, mače je briga. Ima li rep?“",
+          "lead": "Koviljka vidi gosta.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Ima.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Onda je mače. Da nema rep, bilo bi nešto iz Knjige za šta se ide kod veterinara.“",
+          "lead": "Koviljka presuđuje.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„A veterinar nema šta da radi kod mačeta?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Veterinar ima posla sa onim što je u Knjizi. Ako je mače, mače. Ako nije, neka se vrati odakle je došlo.“",
+          "lead": "Koviljka o veterinaru.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "Svi u dolini znaju šta je Knjiga životinja: debela, sa platnenim povezom, stoji u svakoj školi. U njoj je svaka kokoška, koza i mačka koju su doseljenici doneli. Planeta nije imala svojih.",
+          "lead": "Knjiga životinja."
+        },
+        {
+          "t": "„Znači, sve je popisano. I kokoške?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Koviljka spušta jedno jaje na sto, pa ga vraća u kecelju, pa ga opet spušta. Gleda mače koje zuri u jaje kao u drugog gosta.",
+          "lead": "Koviljka spušta jaje."
+        },
+        {
+          "t": "„Ja mu ne bih dala ništa. Od hrane se vežu za kuću. Ali ako već hoćeš, nemoj mu dati moje, ja imam od čega da živim.“",
+          "lead": "Koviljka savetuje.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Tvoje ne diram, Koviljka.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Iz kecelje, ispod jaja, Koviljka vadi komadić svežeg sira i kao slučajno ga ostavlja na ivici stola. Onda se pravi da gleda kroz prozor.",
+          "lead": "Iz kecelje izlazi sir."
+        },
+        {
+          "t": "Na stolu je sir koji Koviljka nije donela. U ćupu ima mleka, a na peći bakin pasulj, koji si skuvao sinoć po sećanju.",
+          "tf": "Na stolu je sir koji Koviljka nije donela. U ćupu ima mleka, a na peći bakin pasulj, koji si skuvala sinoć po sećanju.",
+          "lead": "Šta da mu daš."
+        }
+      ],
+      "prompt": "Mače gleda u tebe i otvara usta bez glasa.",
+      "choices": [
+        {
+          "id": "s2_sir",
+          "text": "Daješ mu Koviljkin sir.",
+          "next": "papuca"
+        },
+        {
+          "id": "s2_mleko",
+          "text": "Sipaš mu mleko u tanjirić.",
+          "next": "papuca"
+        },
+        {
+          "id": "s2_pasulj",
+          "text": "Nudiš mu kašiku pasulja.",
+          "next": "papuca"
+        }
+      ]
+    },
+    "papuca": {
+      "chapter": "c1",
+      "paragraphs": [
+        {
+          "t": "Sir nestaje brže nego što si ga stigao spustiti. Koviljka se okreće od prozora i kaže da sir nije njen, da ga je našla, i da od sutra sir mora negde drugde da se nađe.",
+          "tf": "Sir nestaje brže nego što si ga stigla spustiti. Koviljka se okreće od prozora i kaže da sir nije njen, da ga je našla, i da od sutra sir mora negde drugde da se nađe.",
+          "lead": "Mrva jede.",
+          "if": {
+            "pick": "s2_sir"
+          }
+        },
+        {
+          "t": "Mleko nestaje do dna, pa mače liže tanjirić dok ne otklizi do praga. Koviljka kaže da je to nevaspitanje i da će sutra doneti dublju posudu.",
+          "lead": "Mrva pije.",
+          "if": {
+            "pick": "s2_mleko"
+          }
+        },
+        {
+          "t": "Mače pojede tri kašike pasulja i legne na leđa, nemoćno od sreće. Koviljka ga gleda dugo, pa te pita za recept. To je prvi put da te pita za bilo šta.",
+          "lead": "Mrva i pasulj.",
+          "if": {
+            "pick": "s2_pasulj"
+          }
+        },
+        {
+          "t": "Prolaze tri nedelje. Mače sada ima ime: Mrva, jer je tako sitno. Kad cokneš jezikom, dolazi. Kad coknu Koviljka ili Boško, gleda u zid.",
+          "lead": "Treća nedelja."
+        },
+        {
+          "t": "„Mrva. Ovamo.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Mrva dotrči, udari glavom o tvoju cevanicu i zaprede. Glas je dubok, mnogo dublji nego što bi iz tako malog tela smeo da izađe, i čaše u ormaru tiho zazuje.",
+          "lead": "Mrva dolazi."
+        },
+        {
+          "t": "„Mrvo, dosta. Probudićeš šerpu.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Koviljka, koja je došla samo da vrati šerpu, sedi na tvojoj stolici i spava sa otvorenim ustima. Probudi se tek kad Mrva prestane da prede.",
+          "lead": "Koviljka spava."
+        },
+        {
+          "t": "„Spavala si, Koviljka.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Nisam spavala. Razmišljala sam s očima zatvorenim, to se u mojim godinama radi.“",
+          "lead": "Koviljka nije spavala.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Razumem. Sa zatvorenim očima i otvorenim ustima.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Sunca zalaze jedno za drugim. U Koviljkinom dvorištu kokoške odjednom ućute, sve istovremeno, kao da je neko spustio poklopac na njih. Mrva ustaje i gleda ka planini.",
+          "lead": "Predvečerje u dvorištu."
+        },
+        {
+          "t": "„Vetar. Kad duva s gornje strane, kokoške se prave važne. A tvoje mače gleda u vetar, eto ti pameti.“",
+          "lead": "Koviljka krivi vetar.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Nema vetra, Koviljka.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Onda ima vetra koji ti ne vidiš. Ja sam ovde sedamdeset dve godine, znam ja naše vetrove.“",
+          "lead": "Koviljka ostaje pri svome.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Vetrovi, znači. Laku noć, vetrovi.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Sledećeg jutra Koviljka stoji na tvom pragu u jednoj papuči. Drugu, plavu, sa pomponom, nalaziš pod svojim krevetom, sa pola pompona i tragovima veoma malih zuba.",
+          "lead": "Jutro i papuča."
+        },
+        {
+          "t": "„Dobro jutro. Nešto nije u redu?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Imala sam dve papuče. Imala sam ih sinoć, a sad imam jednu. Da mi neko ne kaže da ih je pojeo vetar.“",
+          "lead": "Koviljka traži papuču.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Niko to nije rekao.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Mrva sedi nasred kuhinje sa komadom plavog pompona na brku i gleda u plafon, potpuno nedužna.",
+          "lead": "Mrva ne pomaže."
+        }
+      ],
+      "prompt": "Koviljka čeka, a plavi pompon je na Mrvinom brku.",
+      "choices": [
+        {
+          "id": "s3_istina",
+          "text": "„Mrva ju je pojela. Nabaviću ti nove.“",
+          "next": "trg"
+        },
+        {
+          "id": "s3_vetar",
+          "text": "„Možda ipak vetar.“",
+          "next": "trg"
+        },
+        {
+          "id": "s3_svoja",
+          "text": "Ćutiš i daješ joj jednu od bakinih papuča.",
+          "next": "trg"
+        }
+      ]
+    },
+    "trg": {
+      "chapter": "c2",
+      "showChapter": true,
+      "img": "trg",
+      "paragraphs": [
+        {
+          "t": "Koviljka i sada, usred leta, priča po selu kako si joj priznao papuču. Kaže da je to bio prvi pošten postupak u dolini otkad je nestala treća klupa.",
+          "tf": "Koviljka i sada, usred leta, priča po selu kako si joj priznala papuču. Kaže da je to bio prvi pošten postupak u dolini otkad je nestala treća klupa.",
+          "lead": "Koviljka i pompon.",
+          "if": {
+            "pick": "s3_istina"
+          }
+        },
+        {
+          "t": "Koviljka od tada svima priča da u dolini ima vetar koji jede papuče. Gvozden je o tom vetru već tražio pismeni izveštaj.",
+          "lead": "Vetar i pompon.",
+          "if": {
+            "pick": "s3_vetar"
+          }
+        },
+        {
+          "t": "Koviljka i sada nosi bakinu papuču uz svoju jednu plavu, i kaže da je to dobar par, samo se ne slažu oko smera.",
+          "lead": "Bakine papuče.",
+          "if": {
+            "pick": "s3_svoja"
+          }
+        },
+        {
+          "t": "„Dobro jutro, Mrvo. Pomeri se malo.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Selo se zove Tri Klupe, a na trgu su dve. O trećoj svako ima svoju priču i nijedna se ne slaže s drugom. Mrva, sada velika kao ovčarski pas, leži preko jedne i pola druge.",
+          "lead": "Trg sa dve klupe."
+        },
+        {
+          "t": "„Šta se desilo sa trećom klupom?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Izgorela je u peći one velike zime. Ja sam je ložila. Ne kajem se, bila je klimava.“",
+          "lead": "Koviljka zna za treću klupu.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Ložila si javnu klupu?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Poslata je poštom na popravku i nikad nije stigla. Ja bih znao, ja sam poštar, ali nikome ništa ne pričam.“",
+          "lead": "Boško zna bolje.",
+          "who": "Boško"
+        },
+        {
+          "t": "„Osim nama.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Gvozden, predsednik seoskog veća, dolazi sa sveskom pod miškom. Krupan je, pedeset i nešto, i voli da svaka stvar ima pravilo pre nego što se desi.",
+          "lead": "Gvozden dolazi."
+        },
+        {
+          "t": "„Treće klupe nikad nije bilo. Ime sela je odobreno greškom. A ova mačka leži na javnoj imovini bez dozvole, i na to imamo pravilo, ili ćemo ga imati.“",
+          "lead": "Gvozden ima stav.",
+          "who": "Gvozden"
+        },
+        {
+          "t": "„Ne zauzima celu klupu.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Zauzima jednu i po. Prva tačka dnevnog reda: da li mačka sme da sedi na dve klupe istovremeno. Druga: da li mačka sme da glasa.“",
+          "lead": "Gvozden otvara svesku.",
+          "who": "Gvozden"
+        },
+        {
+          "t": "„Šta bi glasala?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Mrva se okreće na bok i zaprede. Gvozden počinje da čita tačku prvu, stigne do reči „istovremeno“ i zaspi, stojeći, sa sveskom na grudima. Za njim zaspe Boško, pa dve žene kod česme.",
+          "lead": "Predenje na trgu."
+        },
+        {
+          "t": "„Laku noć, veće.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Gvozdenova sveska sklizne na zemlju i otvori se na strani sa naslovom „Pravilo o spavanju na sednici“. Strana je prazna. Verovatno ju je pisao pored Mrve.",
+          "lead": "Sednica u snu."
+        },
+        {
+          "t": "Jedini budan je Relja, devetogodišnji dečak sa olovkom za uvom. Kaže da je na njega predenje slabije, jer je mlad. Vuče te za rukav ka školi, gde na dovratku stoje Mrvine visine.",
+          "lead": "Relja meri."
+        },
+        {
+          "t": "„Kako to da ti ne spavaš, Relja?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„U aprilu je bila ispod moje ruke. U maju kod brave. Sad je kod trećeg eksera. Ako nastavi, do zime ide iznad vrata.“",
+          "lead": "Relja ima dokaz.",
+          "who": "Relja"
+        },
+        {
+          "t": "„Mačke ne idu iznad vrata.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Koliko ti treba da je izmeriš?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Jedan minut ako je budna, deset ako prede, jer onda moram da se ispravljam. Danas sam se ispravio tri puta.“",
+          "lead": "Relja ima metod.",
+          "who": "Relja"
+        },
+        {
+          "t": "„Pogledao sam u Knjigu. Najveća mačka je nacrtana pored kofe. Ova je veća od dve kofe.“",
+          "lead": "Relja sumnja.",
+          "who": "Relja"
+        },
+        {
+          "t": "„Dve kofe. Razumem.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Do leta je Mrva prerasla tvoju kuhinju: svako jutro nosi sto na leđima do vrata. Koviljka nudi kokošinjac, i to glasno i s gnušanjem. Relja nudi školsku ostavu. Na bregu stoji tvoj stari ambar.",
+          "lead": "Gde da živi."
+        }
+      ],
+      "prompt": "Neko mora da joj da krov, a tvoj je premali.",
+      "choices": [
+        {
+          "id": "s4_koka",
+          "text": "Kod Koviljke, u kokošinjac.",
+          "next": "koka",
+          "w": {
+            "b": 1
+          }
+        },
+        {
+          "id": "s4_skola",
+          "text": "U školu, kod Relje.",
+          "next": "skola",
+          "w": {
+            "a": 1
+          }
+        },
+        {
+          "id": "s4_ambar",
+          "text": "U tvoj stari ambar na bregu.",
+          "next": "ambar_leto",
+          "w": {
+            "c": 1
+          }
+        }
+      ]
+    },
+    "koka": {
+      "chapter": "c2",
+      "img": "kokosinjac",
+      "paragraphs": [
+        {
+          "t": "Koviljkin kokošinjac je građen za dvanaest kokošaka i ima krov koji si ti krpio prošle jeseni. Mrva uđe prednjim delom. Zadnji deo ostaje napolju i mirno maše repom po blatu.",
+          "tf": "Koviljkin kokošinjac je građen za dvanaest kokošaka i ima krov koji si ti krpila prošle jeseni. Mrva uđe prednjim delom. Zadnji deo ostaje napolju i mirno maše repom po blatu.",
+          "lead": "Kokošinjac po meri."
+        },
+        {
+          "t": "„Ovo je sramota. Ja sam ovde hranila kokoške, a sad hranim tvoje mače i kokoške gledaju kako hranim mače.“",
+          "lead": "Koviljka se buni.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Hraniš je?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Ne hranim. Ostavljam. Ako ostavim parče kajgane na pragu, to je između praga i mene.“",
+          "lead": "Koviljka poriče.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "Kokoške se prvi dan drže drugog kraja dvorišta. Trećeg dana jedna spava Mrvi na leđima. Koviljka to vidi i kaže da je ta kokoška oduvek bila čudna.",
+          "lead": "Kokoške se prilagođavaju."
+        },
+        {
+          "t": "„Ja sam mislio da ih se boji.“",
+          "tf": "„Ja sam mislila da ih se boji.“",
+          "lead": "Iznenađenje.",
+          "who": "Ti"
+        },
+        {
+          "t": "Te noći ti Koviljka kuca na prozor u spavaćici. Ne može da spava od pedeset druge godine, kaže, pa te zove da vidiš čudo: spavala je četiri sata, na klupici uz kokošinjac, pored Mrve.",
+          "lead": "Noćna smena."
+        },
+        {
+          "t": "„Ako ikome kažeš, poreći ću. I uzeću kaput, jer je napolju hladno, a mače je toplo, i to je sve.“",
+          "lead": "Koviljka to ne priznaje.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Nikome. Ni Bošku.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Bošku najmanje. On bi to pričao tri sela, i to tiho, da svako čuje.“",
+          "lead": "Koviljka se smeje.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "U sumrak kokoške opet ućute, sve odjednom. Mrva ustaje, zadnjim delom ruši korito i gleda ka planini. Uši joj se okreću prema gornjem putu, kao da neko tamo cokće.",
+          "lead": "Sumrak bez kokošaka."
+        },
+        {
+          "t": "„Čuješ nešto, Mrvo?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Koviljka kaže da je to vetar i da ga je čula i kao devojčica, svake pete godine, uvek sa gornje strane. Odmah zatim kaže da se ne seća da je to rekla.",
+          "lead": "Koviljka se seća."
+        },
+        {
+          "t": "„Svake pete godine?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Rekla sam vetar. Idi spavaj. Ja ću malo da sedim ovde, da mi ne pobegnu kokoške.“",
+          "lead": "Koviljka okreće priču.",
+          "who": "Koviljka"
+        }
+      ],
+      "prompt": "Mrva i dalje stoji i sluša gornji put.",
+      "choices": [
+        {
+          "id": "s5_zovni",
+          "text": "Cokćeš jezikom da je dozoveš k sebi.",
+          "next": "jesen"
+        },
+        {
+          "id": "s5_slusaj",
+          "text": "Stojiš uz nju i slušaš.",
+          "next": "jesen"
+        },
+        {
+          "id": "s5_vrata",
+          "text": "Zatvaraš kapiju prema gornjem putu.",
+          "next": "jesen"
+        }
+      ]
+    },
+    "skola": {
+      "chapter": "c2",
+      "img": "skola",
+      "paragraphs": [
+        {
+          "t": "Ostava uz učionicu ima jedna vrata, jedan prozor i dve police sa starim globusima. Mrva uđe, ispita svaki globus i jedan otkotrlja Relji pod noge, kao poklon.",
+          "lead": "Učionica sa gostom."
+        },
+        {
+          "t": "„Ostaje zauvek. Raspust je, niko ne dolazi, a ja ću da dolazim svaki dan i da je merim.“",
+          "lead": "Relja je presrećan.",
+          "who": "Relja"
+        },
+        {
+          "t": "„I da je hraniš?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Tata kaže da od kuće nosim samo ono što niko neće da jede. Znači, sve što kuva tata.“",
+          "lead": "Relja ima plan.",
+          "who": "Relja"
+        },
+        {
+          "t": "Relja donosi Knjigu životinja, težu od njega, i otvara je kod mačaka. Sedam strana mačaka: crne, prugaste, sa čuperkom na uhu. Nijedna sa pegama koje se menjaju, a Mrvine su od maja požutele.",
+          "lead": "Knjiga na klupi."
+        },
+        {
+          "t": "„Možda je nisu stigli naslikati.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Učiteljica kaže da ako životinje nema u Knjizi, onda ne postoji. A ona mi upravo liže lakat, pa neko nije u pravu.“",
+          "lead": "Relja ne veruje.",
+          "who": "Relja"
+        },
+        {
+          "t": "Iz sveske istrže list i crta. Najpre uši, pa pege, jednu po jednu, broj po broj. Na vrh piše: „Strana koja fali.“ Onda briše „fali“ i piše „nedostaje“, jer je to lepše.",
+          "lead": "Relja crta."
+        },
+        {
+          "t": "„Koliko pega ima?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Trideset i jedna s leve strane, trideset s desne. Sinoć ih je bilo po trideset. Raste i njih više ima.“",
+          "lead": "Relja je prebrojao.",
+          "who": "Relja"
+        },
+        {
+          "t": "U sumrak staklena vitrina sa uzorcima zemlje počinje da zuji, tanko, pa dublje. Mrva ne prede. Ona sluša, sa ušima okrenutim ka planini, a zujanje dolazi spolja, s gornjeg puta.",
+          "lead": "Vitrina zuji."
+        },
+        {
+          "t": "„To nije ona. Vidi, usta su joj zatvorena.“",
+          "lead": "Relja primećuje prvi.",
+          "who": "Relja"
+        },
+        {
+          "t": "„Onda šta je?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Deda je govorio da to planina ponekad hrče. Svake pete godine, rekao je, pa niko ne ustaje da je probudi.“",
+          "lead": "Relja sleže ramenima.",
+          "who": "Relja"
+        },
+        {
+          "t": "Zujanje se prekida usred tona. Mrva ostane još trenutak kao kip, pa legne, a Relja piše na ivici strane: „Sluša.“",
+          "lead": "Zujanje prestaje."
+        }
+      ],
+      "prompt": "Relja drži olovku i gleda te.",
+      "choices": [
+        {
+          "id": "s5_boja",
+          "text": "Daješ mu svoje drvene bojice.",
+          "next": "jesen"
+        },
+        {
+          "id": "s5_sapa",
+          "text": "Držiš Mrvinu šapu da je precrta.",
+          "next": "jesen"
+        },
+        {
+          "id": "s5_uho",
+          "text": "Kažeš mu da zapiše i kad planina hrče.",
+          "next": "jesen"
+        }
+      ]
+    },
+    "ambar_leto": {
+      "chapter": "c2",
+      "img": "ambar",
+      "paragraphs": [
+        {
+          "t": "Ambar je kosi, stari i tvoj, sa rupom u krovu koju planiraš da zakrpiš od prošle zime. Trava oko njega je žuta kao slama, a s brega se vidi celo selo i obe klupe.",
+          "lead": "Ambar na bregu."
+        },
+        {
+          "t": "Mrva obiđe ambar tri puta, pa legne tačno ispod rupe u krovu i gleda u nebo. Rupa joj je, izgleda, glavna prednost.",
+          "lead": "Useljenje."
+        },
+        {
+          "t": "„Zakrpiću je. Jednog dana.“",
+          "lead": "Obećanje.",
+          "who": "Ti"
+        },
+        {
+          "t": "Već drugog dana na breg se penje pola sela „samo da vide“. Koviljka nosi jaja, koja ne donosi za mačku. Boško nosi poštu koja nije za tebe. Gvozden nosi merni kanap.",
+          "lead": "Gosti na bregu."
+        },
+        {
+          "t": "„Ambar na bregu spada u seosku imovinu dok se ne dokaže suprotno. Životinja u ambaru spada u ambar. Prema tome, imamo seosku životinju.“",
+          "lead": "Gvozden meri.",
+          "who": "Gvozden"
+        },
+        {
+          "t": "„To je moja životinja.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Odlično. Onda tvoja životinja plaća seosku taksu na krov koji nema.“",
+          "lead": "Gvozden zapisuje.",
+          "who": "Gvozden"
+        },
+        {
+          "t": "Mrva zaprede. Gvozden sedne na balu sena i nastavi rečenicu u snu. Koviljka legne na svoj kaput. Boško zaspi sa pismom u ustima.",
+          "lead": "Predenje na bregu."
+        },
+        {
+          "t": "„Lepo. Sad imam tišinu.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Dok oni spavaju, gledaš stari stub kod vrata. Visoko, mnogo više nego što ti dosežeš, idu četiri duboke brazde. Stare su, pocrnele od kiša, i tu su od pre bakinog vremena.",
+          "lead": "Tragovi na stubu."
+        },
+        {
+          "t": "„Ko je ovde oštrio kandže?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Mrva ne gleda stub. Ustaje, uvlači vazduh i okreće uši prema planini. U sumrak sve ptice na brdu ućute, sve istovremeno, a iz ambara se čuje kako zuji stara limena kanta.",
+          "lead": "Mrva sluša."
+        },
+        {
+          "t": "„Vetar. Uvek s te strane duva kad se koze ne penju gore. A nije se penjala nijedna od moje bake.“",
+          "lead": "Koviljka se budi.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Zašto se ne penju?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Jer su pametnije od tebe. Daj mi kaput, hladno je, i ne gledaj tako, spavala sam samo da odmorim noge.“",
+          "lead": "Koviljka ustaje.",
+          "who": "Koviljka"
+        }
+      ],
+      "prompt": "Uši su joj još okrenute prema planini.",
+      "choices": [
+        {
+          "id": "s5_brazda",
+          "text": "Meriš brazde na stubu rukom.",
+          "next": "jesen"
+        },
+        {
+          "id": "s5_sedni",
+          "text": "Sedaš uz Mrvu i slušaš s njom.",
+          "next": "jesen"
+        },
+        {
+          "id": "s5_zovni2",
+          "text": "Cokćeš jezikom da je vratiš.",
+          "next": "jesen"
+        }
+      ]
+    },
+    "jesen": {
+      "chapter": "c3",
+      "showChapter": true,
+      "img": "ambar",
+      "paragraphs": [
+        {
+          "t": "Kapija prema gornjem putu ostala je zatvorena, ali Mrva je preskače svake večeri, pa se vraća i gleda te kao da si ti to smislio.",
+          "tf": "Kapija prema gornjem putu ostala je zatvorena, ali Mrva je preskače svake večeri, pa se vraća i gleda te kao da si ti to smislila.",
+          "lead": "Gledaš gornju stranu.",
+          "if": {
+            "pick": "s5_vrata"
+          }
+        },
+        {
+          "t": "Relja u svesci ima već trinaest večeri hrkanja planine, a pored svake crta malu pegu.",
+          "lead": "Zapisi o hrkanju.",
+          "if": {
+            "pick": "s5_uho"
+          }
+        },
+        {
+          "t": "Izmerio si brazde na stubu svojom šakom: četiri, svaka šira od tvog palca. Nisi to nikome rekao.",
+          "tf": "Izmerila si brazde na stubu svojom šakom: četiri, svaka šira od tvog palca. Nisi to nikome rekla.",
+          "lead": "Brazde.",
+          "if": {
+            "pick": "s5_brazda"
+          }
+        },
+        {
+          "t": "„Znam, Mrvo. Ne ide ti se gore. Ili ide.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Stigla je jesen i Mrva je velika kao tele. Kokošinjac, ostava, kuhinja: nigde više ne staje. Ostaje tvoj ambar na bregu, a i u njega ulazi bokom.",
+          "lead": "Jesen i ambar."
+        },
+        {
+          "t": "Na bregu, svako veče, pokuša da uđe u tvoju staru kapu. Stane joj tačno jedna šapa. Zaprede i zaspi tako.",
+          "lead": "Stara navika.",
+          "if": {
+            "pick": "s1_kapa"
+          }
+        },
+        {
+          "t": "„Uđi, ima mesta. Za sada.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti",
+          "if": {
+            "pick": "s1_kapa"
+          }
+        },
+        {
+          "t": "Svako veče traži tvoj džemper, onaj sa rupom. Danas joj na glavi stoji kao kapa, a ona ne primećuje.",
+          "lead": "Stara navika.",
+          "if": {
+            "pick": "s1_dzemper"
+          }
+        },
+        {
+          "t": "„Uđi, ima mesta. Za sada.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti",
+          "if": {
+            "pick": "s1_dzemper"
+          }
+        },
+        {
+          "t": "Svako veče gura njušku u tvoju kantu za alat. Ulazi samo nos, ali ona dugo tako stoji, kao da se seća.",
+          "lead": "Stara navika.",
+          "if": {
+            "pick": "s1_kanta"
+          }
+        },
+        {
+          "t": "„Uđi, ima mesta. Za sada.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti",
+          "if": {
+            "pick": "s1_kanta"
+          }
+        },
+        {
+          "t": "„Neko se penje uz breg. Bez daha.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Penje se Boško, bez bicikla, i sav crven. Za njim idu Koviljka i Relja. U torbi mu je veliki beli koverat sa plavom ivicom.",
+          "lead": "Boško na bregu."
+        },
+        {
+          "t": "„Ja nikome nisam rekao. Osim jednom čoveku u pošti u dolini. I njegovoj sestri. I on je, čini mi se, pomenuo Muzeju.“",
+          "lead": "Boško priznaje.",
+          "who": "Boško"
+        },
+        {
+          "t": "„Muzeju? Onom sa Knjigom?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Muzeju. Šalju obrazac. Kaže se da je to prva faza, a druga faza je nova faza.“",
+          "lead": "Boško predaje koverat.",
+          "who": "Boško"
+        },
+        {
+          "t": "Muzej u dalekom gradu čuva Knjigu. Učtiv je, spor i udaljen, i pita sve redom: „Ime životinje. Broj nogu. Ako je više od četiri, priložiti razlog.“",
+          "lead": "Obrazac."
+        },
+        {
+          "t": "„Četiri. Razlog ne treba.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Ima još: „Da li životinja ima perje? Ako nema, objasnite zašto.“ Muzej je baš radoznao.“",
+          "lead": "Relja čita dalje.",
+          "who": "Relja"
+        },
+        {
+          "t": "„Koliko strana ima?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Devet. Poslednja je za potpis onoga ko je životinju video, a ima još mesta za potpis životinje.“",
+          "lead": "Boško broji.",
+          "who": "Boško"
+        },
+        {
+          "t": "„Za potpis životinje?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Koviljka uzima obrazac, drži ga predaleko od očiju i dugo ćuti. Onda kaže nešto što sve zaustavlja.",
+          "lead": "Koviljka čita."
+        },
+        {
+          "t": "„Ako u Knjigu upišeš životinju koja je odavde, a niko je nije doneo, dolina se zatvara. Nema koza na gornjem pašnjaku. Nema novih krovova.“",
+          "lead": "Koviljka se ne šali.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Nema novih krovova?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„A na obe klupe sede gosti. Tako je pisalo u starim pravilima, moja baka ih je čitala za peć.“",
+          "lead": "Koviljka nastavlja.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Ko bi sedeo kod nas na klupi?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Ljudi sa naočarima. Ljudi koji pitaju gde je toalet. I ja bih im rekla, ali ne rado.“",
+          "lead": "Koviljka o gostima.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Rekla bi im gde je toalet.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Ali ako niko ne kaže, niko neće doći da zna kako se ona leči. Šta ako se razboli?“",
+          "lead": "Relja vidi drugu stranu.",
+          "who": "Relja"
+        },
+        {
+          "t": "Mrva leži i leniva liže šapu, veliku kao tvoj tanjir. Obrazac leži na bali sena, a olovka ti je već u ruci, jer svi nekako gledaju u tebe.",
+          "lead": "Olovka u ruci."
+        },
+        {
+          "t": "„Zašto baš ja?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Jer samo tebe sluša. Ja je zovem po ceo dan, a ona gleda u zid. Ti cokneš i evo je.“",
+          "lead": "Koviljka odgovara.",
+          "who": "Koviljka"
+        }
+      ],
+      "prompt": "Na vrhu obrasca stoji: „Vrsta životinje.“",
+      "choices": [
+        {
+          "id": "s7_istina",
+          "text": "Popunjavaš sve onako kako jeste, sa pegama i predenjem.",
+          "next": "vida",
+          "w": {
+            "a": 2
+          }
+        },
+        {
+          "id": "s7_macka",
+          "text": "Upisuješ: „Mačka, velika.“",
+          "next": "vida",
+          "w": {
+            "b": 2
+          }
+        },
+        {
+          "id": "s7_nista",
+          "text": "Stavljaš obrazac u hlebnjak i ne šalješ ga.",
+          "next": "vida",
+          "w": {
+            "c": 2
+          }
+        }
+      ]
+    },
+    "vida": {
+      "chapter": "c3",
+      "paragraphs": [
+        {
+          "t": "Žena iz Muzeja, po imenu Vida, ipak stiže, poslednjim autobusom pred sneg. Kaže da je u Muzeju jedan obrazac bio toliko iscrpan da su ga čitali naglas, pa je krenula odmah.",
+          "lead": "Poslednji autobus.",
+          "if": {
+            "pick": "s7_istina"
+          }
+        },
+        {
+          "t": "Žena iz Muzeja, po imenu Vida, ipak stiže, poslednjim autobusom pred sneg. Kaže da u Muzeju nema nijednog drugog „Mačka, velika“ i da je neko hteo da vidi koliko velika.",
+          "lead": "Poslednji autobus.",
+          "if": {
+            "pick": "s7_macka"
+          }
+        },
+        {
+          "t": "Žena iz Muzeja, po imenu Vida, ipak stiže, poslednjim autobusom pred sneg. Boško je, kaže, sam pisao Muzeju, za svaki slučaj.",
+          "lead": "Poslednji autobus.",
+          "if": {
+            "pick": "s7_nista"
+          }
+        },
+        {
+          "t": "„Vi ste iz Muzeja?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Ima tridesetak godina, tamnu kosu vezanu maramom, kofer pun tankih svezaka i osmeh koji drži dok ne ugleda Mrvu. Tada stane, a kofer joj padne na nogu.",
+          "lead": "Vida sa koferom."
+        },
+        {
+          "t": "„Da vam pomognem sa koferom?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Znam sve mačke iz Knjige. Sve. Od domaće do one sa čuperkom. Samo se bojim svega što je veće od kokoške.“",
+          "lead": "Vida se predstavlja.",
+          "who": "Vida"
+        },
+        {
+          "t": "„Koliko veća od kokoške je ova?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Otprilike četrdeset kokošaka. Stojite između mene i nje, molim vas. Ne pomerajte se.“",
+          "lead": "Vida računa.",
+          "who": "Vida"
+        },
+        {
+          "t": "Mrva priđe, spusti glavu i pomiriše joj kolena. Vida ne diše. Mrva zaprede, i Vida se, sa strahom još na licu, sruši u seno i zaspi.",
+          "lead": "Mrva se predstavlja."
+        },
+        {
+          "t": "„To se svima desi.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Kad se probudi, autobusa nema do proleća. Prolaz se zatvara prvim velikim snegom. Vida sedi na bali i gleda cipele, koje su za grad, i računa gde će spavati.",
+          "lead": "Autobus je otišao."
+        },
+        {
+          "t": "„Cipele su za grad.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Spavaćeš kod mene, imam krevet koji niko ne koristi. I kokošku, da ti bude nešto manje od tebe.“",
+          "lead": "Koviljka nudi sobu.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Šta radiš ovde do proleća?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Proveravam. Ako je mačka, pišem „mačka“ i idem. Ako nije u Knjizi, pišem novu stranu. A to se nije desilo od kada Knjiga postoji.“",
+          "lead": "Vida objašnjava.",
+          "who": "Vida"
+        },
+        {
+          "t": "Vida uzima Reljinu stranu koja nedostaje, sa pegama i šapom. Gleda je dugo, ispravlja jednu strelicu, a onda se seti da se boji i sklanja se iza tebe.",
+          "lead": "Vida i Reljine strane."
+        },
+        {
+          "t": "„Samo polako. Ne ujeda.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Ne pišem „ne ujeda“ dok ne prođe zima. To je u pravilima Muzeja, strana sto devet. Ili je u mojim.“",
+          "lead": "Vida nije sigurna.",
+          "who": "Vida"
+        },
+        {
+          "t": "Mrva leži na prednjim šapama. Pege su joj, sa jesenjim danima, prešle u boju opeke i, kad zaprede, meko svetlucaju, sporo, kao žar pod pepelom.",
+          "lead": "Šta joj prvo pokazuješ."
+        }
+      ],
+      "prompt": "Vida drži svesku i čeka da joj nešto pokažeš.",
+      "choices": [
+        {
+          "id": "s8_pege",
+          "text": "Pokazuješ joj kako pege svetlucaju dok prede.",
+          "next": "sneg"
+        },
+        {
+          "id": "s8_dovratak",
+          "text": "Vodiš je do Reljinog dovratka.",
+          "next": "sneg"
+        },
+        {
+          "id": "s8_caj",
+          "text": "Prvo joj kuvaš čaj i ne pokazuješ ništa.",
+          "next": "sneg"
+        }
+      ]
+    },
+    "sneg": {
+      "chapter": "c4",
+      "showChapter": true,
+      "img": "sneg",
+      "paragraphs": [
+        {
+          "t": "Vida je nedeljama posle svake večere sedela uz ambar, sa sveskom na kolenu, i crtala svetlucanje, sve dok joj se prsti nisu smrzli.",
+          "lead": "Pege u mraku.",
+          "if": {
+            "pick": "s8_pege"
+          }
+        },
+        {
+          "t": "Vida je dovratak prerisala u prvoj nedelji i od tada svake nedelje dodaje crtu, sa datumom i temperaturom.",
+          "lead": "Dovratak.",
+          "if": {
+            "pick": "s8_dovratak"
+          }
+        },
+        {
+          "t": "Vida još priča o tom čaju. Kaže da je to bio prvi put da joj neko nešto pokaže tako što ne pokaže ništa.",
+          "lead": "Čaj.",
+          "if": {
+            "pick": "s8_caj"
+          }
+        },
+        {
+          "t": "„Hladno ti je, Mrvo?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Sneg pada tri dana. Selo je belo, prozori žuti, a obe klupe nose po kapu snega. Mrva više ne staje ni kroz vrata ambara; sišla je na trg i leži između klupa, i sneg se na njoj topi.",
+          "lead": "Prvi sneg."
+        },
+        {
+          "t": "Koviljka joj plete ogrtač od pet starih džempera. Kaže da je za koze. U dolini nema koze te veličine, a ona to zna.",
+          "lead": "Zimske navike."
+        },
+        {
+          "t": "„Za koje koze, Koviljka?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Za one buduće. Ja planiram unapred, za razliku od nekih koji plaču što se krov ne zakrpi sam.“",
+          "lead": "Koviljka ne priznaje.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "Noćima spavaju uz nju redom: Koviljka, Boško, koji kaže da čuva poštu, i beba sa donjeg kraja, koja inače ne spava nikako.",
+          "lead": "Zima uz Mrvu."
+        },
+        {
+          "t": "„Poštu? Koju poštu?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Onu koju ću doneti na proleće. Treba da bude neko tu kad stigne, a ovde je toplo.“",
+          "lead": "Boško o pošti.",
+          "who": "Boško"
+        },
+        {
+          "t": "„Toplo je, to stoji.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Jedne noći čaše u selu zuje sve zajedno. Mrva ustaje. Iz nje izlazi predenje, tiho i pitajuće, a onda s planine stiže odgovor, mnogo dublji. Sneg sklizne sa krovova.",
+          "lead": "Druga nedelja."
+        },
+        {
+          "t": "„Čuli ste to?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Nisam čuo ništa. I nikome neću reći da nisam čuo ništa s planine, tri puta, sasvim jasno.“",
+          "lead": "Boško šapće.",
+          "who": "Boško"
+        },
+        {
+          "t": "„Bolje da niko ne kaže, onda.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Prozori se pale jedan za drugim. Ljudi stoje u spavaćicama i šubarama i gledaju ka planini. Koviljka se ne pojavljuje; samo joj se svetlo upali i ostane.",
+          "lead": "Selo gleda gore."
+        },
+        {
+          "t": "„Predlažem da od večeras planina ne sme da prede posle devet. Ko je za, neka digne ruku. Ko spava, broji se kao za.“",
+          "lead": "Gvozden ima predlog.",
+          "who": "Gvozden"
+        },
+        {
+          "t": "„Planina ne zna za devet sati.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Koviljka, gde si?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Tu sam. Pijem čaj. Ne gledam. Kad bi bio samo vetar, ne bih ni ustala.“",
+          "lead": "Koviljka kroz prozor.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "Mrva je otišla do gornje kapije i ne pomera se. Na svaki odgovor s planine odgovori i ona. Kad cokneš, okrene glavu, pogleda te i ostane.",
+          "lead": "Mrva kod kapije."
+        },
+        {
+          "t": "„Mrvo. Ovamo.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Posle dugog trenutka prilazi i stavlja ti čelo na grudi. Teška je toliko da te obara u sneg, i tu ostaje dok joj ne dozvoliš da ustane.",
+          "lead": "Vraća se."
+        }
+      ],
+      "prompt": "Planina je još jednom zapredela, a selo je budno.",
+      "choices": [
+        {
+          "id": "s9_gore",
+          "text": "Ostaješ s njom kod gornje kapije, u mraku.",
+          "next": "jeste_mace"
+        },
+        {
+          "id": "s9_ogrtac",
+          "text": "Vodiš je nazad među klupe i prekrivaš je ogrtačem.",
+          "next": "jeste_mace"
+        },
+        {
+          "id": "s9_svetlo",
+          "text": "Palite sva svetla u selu, da planina vidi da ste tu.",
+          "next": "jeste_mace"
+        }
+      ]
+    },
+    "jeste_mace": {
+      "chapter": "c4",
+      "img": "skola",
+      "paragraphs": [
+        {
+          "t": "Sinoć ste stajali kod gornje kapije do zore. Mrva je nekoliko puta pogledala tebe, pa gore, kao da poredi.",
+          "lead": "Kod kapije.",
+          "if": {
+            "pick": "s9_gore"
+          }
+        },
+        {
+          "t": "Ogrtač od pet džempera bio je pokriven ujutru snegom, a Mrva ispod njega budna, sa ušima okrenutim ka planini.",
+          "lead": "Pod ogrtačem.",
+          "if": {
+            "pick": "s9_ogrtac"
+          }
+        },
+        {
+          "t": "Sinoć ste palili sve lampe u selu. Planina je odgovorila kraće, kao da pita šta se to slavi.",
+          "lead": "Sva svetla.",
+          "if": {
+            "pick": "s9_svetlo"
+          }
+        },
+        {
+          "t": "U školi, pod belom svetlošću sa prozora, Vida je poređala Reljine crteže po datumima: proleće, leto, jesen. Zatim dugo hoda pored njih i ne kaže ništa.",
+          "lead": "Vida kod table."
+        },
+        {
+          "t": "„Šta vidiš?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Uši su iste veličine od maja. Telo raste, uši ne. Šape su joj prevelike za telo. Ponaša se kao beba koja nema majku.“",
+          "lead": "Vida pokazuje na uši.",
+          "who": "Vida"
+        },
+        {
+          "t": "Koviljka sedi u dečjoj klupi sa kolenima do brade. Relja drži olovku nad praznom stranom. Gvozden spava uz zid, mada Mrva nije ni tu.",
+          "lead": "Koviljka i Relja."
+        },
+        {
+          "t": "„Pa šta je ona?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Vida spušta svesku na sto. Gleda kroz prozor u Mrvin rep, koji leži preko celog dvorišta, i diše sporo, kao čovek koji se sprema na veliki skok.",
+          "lead": "Vida odlaže svesku."
+        },
+        {
+          "t": "„Jeste mače.“",
+          "lead": "Vida izgovara.",
+          "who": "Vida"
+        },
+        {
+          "t": "„Mače.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Niko se ne smeje. Koviljka otvara usta i zatvara ih. Relju olovka pada na pod i kotrlja se dugo, do samog zida.",
+          "lead": "Tišina u učionici."
+        },
+        {
+          "t": "„Ako je ovo mače…“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Onda ono što je doziva nije mače. Tri, možda četiri puta veće. Majka. Čeka da se mače popne pre nego što se zatrpa gornji put.“",
+          "lead": "Vida dovršava.",
+          "who": "Vida"
+        },
+        {
+          "t": "„Put se zatvara kad krene druga mećava. Baka je govorila: svake pete godine gore nešto zove dok se ne zatvori.“",
+          "lead": "Koviljka tiho kaže.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Koliko imamo?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Do sutra uveče. Prva mećava je bila uvod. Kad druga krene, ni pas ne prođe.“",
+          "lead": "Vida gleda nebo.",
+          "who": "Vida"
+        },
+        {
+          "t": "Koviljka prvi put ne pominje vetar. Gleda u prste, koji se sami igraju ivicom marame, i kaže da je dobro što se bar mače ugojilo.",
+          "lead": "Koviljka ne spominje vetar."
+        }
+      ],
+      "prompt": "Vida drži olovku nad praznom stranom Knjige.",
+      "choices": [
+        {
+          "id": "s10_velika",
+          "text": "„Koliko velika je majka?“",
+          "next": "odluka"
+        },
+        {
+          "id": "s10_cekala",
+          "text": "„Kako zna da je čeka?“",
+          "next": "odluka"
+        },
+        {
+          "id": "s10_cuti",
+          "text": "Ćutiš i gledaš Mrvin rep u dvorištu.",
+          "next": "odluka"
+        }
+      ]
+    },
+    "odluka": {
+      "chapter": "c4",
+      "img": "sneg",
+      "paragraphs": [
+        {
+          "t": "Vida ti je posle pitanja o veličini nacrtala ambar, pa iznad njega uši. Relja je na crtežu dodao kuću, da bude jasnije.",
+          "lead": "Veličina majke.",
+          "if": {
+            "pick": "s10_velika"
+          }
+        },
+        {
+          "t": "Vida je dugo razmišljala o tvom pitanju. Kaže da mačke čekaju tako što zovu, a majka neće prestati dok ne čuje odgovor.",
+          "lead": "Kako zna.",
+          "if": {
+            "pick": "s10_cekala"
+          }
+        },
+        {
+          "t": "Vida je ćutala s tobom. Onda je rekla da rep ne laže: već tri dana leži prema gornjem putu.",
+          "lead": "Rep u dvorištu.",
+          "if": {
+            "pick": "s10_cuti"
+          }
+        },
+        {
+          "t": "„Razumem. Gleda gore već tri dana.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Uveče se celo selo okupi na trgu. Na dve klupe sedi onoliko ljudi koliko stane, ostali stoje. Mrva leži između, i sneg se na njoj topi u tihoj pari.",
+          "lead": "Dve klupe u snegu."
+        },
+        {
+          "t": "„Imamo li dnevni red, Gvozdene?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Otvaram vanrednu sednicu. Tačka prva: ko je ovlašćen da zove mačku. Tačka druga: ko je ovlašćen da mačku ne pusti.“",
+          "lead": "Gvozden počinje sednicu.",
+          "who": "Gvozden"
+        },
+        {
+          "t": "„A tačka treća?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Mrva zaprede. Gvozden zastane na reči „ovlašćen“ i zaspi. Koviljka mu uzme svesku iz ruke i stavi je pod sedište, da mu bude toplije.",
+          "lead": "Predenje."
+        },
+        {
+          "t": "„Neka govori ko hoće.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Ja hoću da ostane. Stara sam, ne spavam, a uz nju spavam. To je sve što imam da kažem, i ne gledajte me tako.“",
+          "lead": "Koviljka govori.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Čujem te, Koviljka.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Ako odnesem pravu stranu, doći će ljudi koji znaju kako se o njoj brine. Ali dolina više neće biti vaša kao do sada.“",
+          "lead": "Vida govori.",
+          "who": "Vida"
+        },
+        {
+          "t": "„A ti, Boško?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Ja nemam mišljenje. Nikome ga neću reći. Samo, gore je hladno, a ona je još mala, iako ne izgleda tako.“",
+          "lead": "Boško govori.",
+          "who": "Boško"
+        },
+        {
+          "t": "„Relja, a ti?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Majka je zove. Da mene mama tako zove, ja bih išao. Možda bih se vratio na ručak.“",
+          "lead": "Relja govori.",
+          "who": "Relja"
+        },
+        {
+          "t": "„Čuo sam svakog.“",
+          "tf": "„Čula sam svakog.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Niko ne pita ništa. Sve oči su na tebi, i Vidine, i Koviljkine, i Reljine, jer Mrva ne sluša nikog drugog: ni za korak neće bez tebe.",
+          "lead": "Svi gledaju u tebe."
+        },
+        {
+          "t": "„Znam. Čekate da je ja povedem.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Ne čekamo ništa. Sedimo. Snega ima, a klupe su naše.“",
+          "lead": "Koviljka mirno.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "Mrva podiže glavu, gleda te, pa ka planini. Sa vrha dolazi dugo, duboko predenje. Vida drži stranu koja nedostaje, sa Reljinim crtežom i olovkom.",
+          "lead": "Pred tobom."
+        }
+      ],
+      "prompt": "Sneg pada, Mrva te gleda, a planina čeka odgovor.",
+      "choices": [
+        {
+          "id": "s11_reci",
+          "text": "Pružaš Vidi pravu stranu i kažeš da je nosi Muzeju.",
+          "next": "kraj_a1",
+          "w": {
+            "a": 3
+          }
+        },
+        {
+          "id": "s11_zadrzi",
+          "text": "Zadržavaš Mrvu u selu, i svi će o njoj reći isto: „velika mačka“.",
+          "next": "kraj_b1",
+          "w": {
+            "b": 3
+          }
+        },
+        {
+          "id": "s11_gore",
+          "text": "Ustaješ i krećeš s Mrvom gornjim putem.",
+          "next": "kraj_c1",
+          "w": {
+            "c": 3
+          }
+        }
+      ],
+      "hidden": {
+        "id": "s11_sama",
+        "text": "Sediš i čekaš da Mrva sama odluči.",
+        "next": "kraj_c1",
+        "w": {
+          "c": 1
+        },
+        "after": 20
+      }
+    },
+    "kraj_a1": {
+      "chapter": "c5",
+      "showChapter": true,
+      "img": "skola",
+      "paragraphs": [
+        {
+          "t": "Kad je sneg okopnio, Vida je spakovala stranu koja nedostaje u kožnu fasciklu. Na vratima škole stoji Relja sa olovkom i poslednji put meri Mrvu: iznad vrata, za ceo dlan.",
+          "lead": "Proleće i strana."
+        },
+        {
+          "t": "„Pisaću. Muzej će odgovoriti za šest meseci. Ja ću se vratiti za četiri, da ne čekate Muzej.“",
+          "lead": "Vida obećava.",
+          "who": "Vida"
+        },
+        {
+          "t": "„I više se ne bojiš?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Bojim se. Samo se bojim i mnogo drugih stvari, a ova je jedina koja prede.“",
+          "lead": "Vida priznaje.",
+          "who": "Vida"
+        },
+        {
+          "t": "Mrva i dalje ujutru gura šapu u tvoju kapu, koja sada ima rupu i u nju stane tačno jedan prst.",
+          "lead": "Stara navika.",
+          "if": {
+            "pick": "s1_kapa"
+          }
+        },
+        {
+          "t": "Džemper je sada njen. Leži na njemu, a ti ga ne tražiš nazad, jer na njemu više nema rukava.",
+          "lead": "Stara navika.",
+          "if": {
+            "pick": "s1_dzemper"
+          }
+        },
+        {
+          "t": "Kantu za alat ne vraćaš. Mrva je u nju stavila njušku jednom previše i sada je to njena kanta.",
+          "lead": "Stara navika.",
+          "if": {
+            "pick": "s1_kanta"
+          }
+        },
+        {
+          "t": "Gornji pašnjak je prazan. Koviljka svake večeri gleda gore, pa na svoje koze, i kaže da joj to ne smeta. Ti više ne postavljaš nove krovove u dolini, samo krpiš stare.",
+          "lead": "Gornji pašnjak."
+        },
+        {
+          "t": "„Imam i dalje posla. Stari krovovi cure.“",
+          "lead": "Uteha.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Neka cure. Ionako si dužan da mi zakrpiš krov za onu papuču.“",
+          "tf": "„Neka cure. Ionako si dužna da mi zakrpiš krov za onu papuču.“",
+          "lead": "Koviljka o papuči.",
+          "who": "Koviljka",
+          "if": {
+            "pick": "s3_istina"
+          }
+        },
+        {
+          "t": "„Neka cure. Ionako ih vetar pojede, kao i papuče.“",
+          "lead": "Koviljka o vetru.",
+          "who": "Koviljka",
+          "if": {
+            "pick": "s3_vetar"
+          }
+        },
+        {
+          "t": "„Neka cure. Ja i bakina papuča stojimo na kiši isto kao i pre.“",
+          "lead": "Koviljka o papučama.",
+          "who": "Koviljka",
+          "if": {
+            "pick": "s3_svoja"
+          }
+        },
+        {
+          "t": "Noću, s vremena na vreme, sa planine stiže duboko predenje. Mrva podigne glavu, odgovori tiho i spusti je opet na tvoja kolena.",
+          "lead": "Noću gore."
+        }
+      ],
+      "next": "kraj_a2"
+    },
+    "kraj_a2": {
+      "chapter": "c5",
+      "img": "cover",
+      "paragraphs": [
+        {
+          "t": "Na leto stižu prvi gosti, učtivi i tihi, i sedaju na obe klupe. Gvozden im deli pravilnik: „Sa Mrvom se ne pipa bez dozvole.“ Sam zaspi na tački tri.",
+          "lead": "Prvi gosti."
+        },
+        {
+          "t": "„Dobro došli. Ne pipajte bez dozvole.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Muzej šalje nov obrazac, debeo kao Knjiga. Na petoj strani piše: „Broj klupa. Ako ih je manje od tri, priložiti razlog.“",
+          "lead": "Treća klupa u obrascu."
+        },
+        {
+          "t": "„Pojela ju je koza. To piše u svesci, a sveska je zvaničnija od Gvozdena.“",
+          "lead": "Relja ima razlog.",
+          "who": "Relja"
+        },
+        {
+          "t": "„Koliko klupa imamo, Relja?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Na školskom dovratku sada ima dvanaest crta olovkom. Poslednja je na stropu, a iznad nje Relja je nacrtao mali krug, kao dve senke jedna preko druge.",
+          "lead": "Merenje."
+        },
+        {
+          "t": "„Gde ćeš dalje, Relja?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Na krov škole. Odatle se vide obe klupe, Mrva i sve tri sveske ljudi koji su došli.“",
+          "lead": "Relja ima plan.",
+          "who": "Relja"
+        },
+        {
+          "t": "Uveče sedaš na klupu, a gost pored tebe pita kako se zove ta velika životinja. Mrva leži preko tvojih cipela i ne mari ni za šta.",
+          "lead": "Tvoj red."
+        },
+        {
+          "t": "„Mrva.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Dopisaću to na vrh strane. Ime ide pre broja nogu.“",
+          "lead": "Vida dopisuje.",
+          "who": "Vida"
+        },
+        {
+          "t": "Na gornjem putu, na svežem blatu, vide se tragovi veći od tvoje šake. Idu dole, ka selu, i staju kraj prve kuće. Koviljka ostavlja kajganu na pragu i odlazi, ne gledajući.",
+          "lead": "Put ka vrhu."
+        }
+      ],
+      "end": "a"
+    },
+    "kraj_b1": {
+      "chapter": "c5",
+      "showChapter": true,
+      "img": "cover",
+      "paragraphs": [
+        {
+          "t": "Sneg okopni, a Mrva leži između klupa, veća od konja. Na pitanje šta je to, celo selo odgovara isto, i to tako uvežbano da zvuči kao pesma.",
+          "lead": "Proleće na trgu."
+        },
+        {
+          "t": "„Mačka, velika. Ja sam imala jednu istu, samo manju. I ova je manja nego što izgleda, to je od svetla.“",
+          "lead": "Koviljka odgovara prva.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Izgleda da imaš dar.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Vida nije otišla. U Muzej je poslala pismo od dva reda: „Ništa novo.“ Zatim se sat vremena plašila da joj ne poveruju, a zatim da joj poveruju.",
+          "lead": "Vida ostaje."
+        },
+        {
+          "t": "„Kažem „ništa novo“ i ne lažem sasvim. Mačke su stare. Nisam rekla koliko je stara ova.“",
+          "lead": "Vida o strani.",
+          "who": "Vida"
+        },
+        {
+          "t": "„Godinu dana, Vido.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Mrva i dalje ujutru gura šapu u tvoju kapu, koja sada ima rupu i u nju stane tačno jedan prst.",
+          "lead": "Stara navika.",
+          "if": {
+            "pick": "s1_kapa"
+          }
+        },
+        {
+          "t": "„Neka ti, Mrvo.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti",
+          "if": {
+            "pick": "s1_kapa"
+          }
+        },
+        {
+          "t": "Džemper je sada njen. Leži na njemu, a ti ga ne tražiš nazad, jer na njemu više nema rukava.",
+          "lead": "Stara navika.",
+          "if": {
+            "pick": "s1_dzemper"
+          }
+        },
+        {
+          "t": "„Neka ti, Mrvo.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti",
+          "if": {
+            "pick": "s1_dzemper"
+          }
+        },
+        {
+          "t": "Kantu za alat ne vraćaš. Mrva je u nju stavila njušku jednom previše i sada je to njena kanta.",
+          "lead": "Stara navika.",
+          "if": {
+            "pick": "s1_kanta"
+          }
+        },
+        {
+          "t": "„Neka ti, Mrvo.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti",
+          "if": {
+            "pick": "s1_kanta"
+          }
+        },
+        {
+          "t": "Gvozden je napisao „Pravilnik o istoj rečenici“ od jedanaest tačaka. Zaspi na trećoj, a ostalih osam dovršava u snu.",
+          "lead": "Gvozden piše."
+        },
+        {
+          "t": "Kad Mrva tri dana kija, niko ne zna šta da radi. Vida lista sveske, a u njima su sve mačke, male. Koviljka kuva čorbu. Ti sediš uz nju noću i brojiš joj dahove.",
+          "lead": "Šta nedostaje."
+        },
+        {
+          "t": "„Diši, Mrvo.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Četvrtog dana jede dve šerpe čorbe i zaprede tako da zaspi cela ulica. Koviljka kaže da je to bio običan nazeb i da je znala od početka.",
+          "lead": "Četvrtog dana."
+        },
+        {
+          "t": "„A ti, Boško?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Nikome nisam rekao. Osim gostu iz doline, ali on je verovao da je to pas, i ja ga nisam ispravljao.“",
+          "lead": "Boško o tajni.",
+          "who": "Boško"
+        }
+      ],
+      "next": "kraj_b2"
+    },
+    "kraj_b2": {
+      "chapter": "c5",
+      "paragraphs": [
+        {
+          "t": "U maju praviš treću klupu: od debelih greda, nisku i široku, da Mrva može na nju da položi celu glavu. Gvozden hoće da zna po kom je pravilu to klupa.",
+          "lead": "Treća klupa."
+        },
+        {
+          "t": "„Po mom.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Upisujem: „Klupa broj tri, namena: glava.“ I da znate, uvek sam tvrdio da je bila.“",
+          "lead": "Gvozden popušta.",
+          "who": "Gvozden"
+        },
+        {
+          "t": "„Uvek si tvrdio, Gvozdene.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Relja čuva stranu koja nedostaje u fioci pod čarapama. Na njoj su pege, šapa i datumi sa školskog dovratka. Kaže da će je nekom pokazati kad poraste.",
+          "lead": "Reljina sveska."
+        },
+        {
+          "t": "„Kome ćeš je pokazati, Relja?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Nekome ko neće odmah da napravi obrazac.“",
+          "lead": "Relja razmišlja.",
+          "who": "Relja"
+        },
+        {
+          "t": "„Sir sam ja dala prva. To se zna. Ostalo ne.“",
+          "lead": "Koviljka o siru.",
+          "who": "Koviljka",
+          "if": {
+            "pick": "s2_sir"
+          }
+        },
+        {
+          "t": "„Mleko si ti dao, ali sam ja donela dublju posudu. Zapiši i to.“",
+          "lead": "Koviljka o mleku.",
+          "who": "Koviljka",
+          "if": {
+            "pick": "s2_mleko"
+          }
+        },
+        {
+          "t": "„Recept za pasulj ostaje između nas. To je jedina stvar u selu koju niko ne zna.“",
+          "lead": "Koviljka o pasulju.",
+          "who": "Koviljka",
+          "if": {
+            "pick": "s2_pasulj"
+          }
+        },
+        {
+          "t": "„Dogovoreno. Ni Gvozdenu.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "U sumrak sa planine stiže duboko predenje, sve ređe. Mrva podigne uši, dugo sluša i spusti glavu na treću klupu. Kokoške opet progovore.",
+          "lead": "Sumrak."
+        }
+      ],
+      "end": "b"
+    },
+    "kraj_c1": {
+      "chapter": "c5",
+      "showChapter": true,
+      "img": "planina",
+      "paragraphs": [
+        {
+          "t": "Mrva ustaje sama, pre nego što si išta odlučio, i polazi gornjim putem. Posle nekoliko koraka stane, okrene se i čeka. Ti ustaješ.",
+          "tf": "Mrva ustaje sama, pre nego što si išta odlučila, i polazi gornjim putem. Posle nekoliko koraka stane, okrene se i čeka. Ti ustaješ.",
+          "lead": "Mrva ustaje.",
+          "if": {
+            "pick": "s11_sama"
+          }
+        },
+        {
+          "t": "Sneg ti je do kolena, a Mrva ide ispred i pravi stazu. Iznad vas stoji bledi kolut preko celog neba, i pege na njenim bokovima svetlucaju u istom ritmu kao predenje sa vrha.",
+          "lead": "Gornji put."
+        },
+        {
+          "t": "„Ogrtač! Uzmi ogrtač, za koze! Ne gledaj me tako, samo ga uzmi i vrati mi ga!“",
+          "lead": "Koviljka dovikuje.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Vratiću ti ga, Koviljka.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Dole gore prozori, sitni kao iskre. Na trgu su dve klupe, a na jednoj Vida drži lampu i ne pomera se.",
+          "lead": "Selo ostaje dole."
+        },
+        {
+          "t": "Iza poslednje stene leži nešto toliko veliko da ga prvo vidiš kao brdo. Onda brdo otvori oči. Pege po njemu svetlucaju sporo, kao da se cela padina seća nečega.",
+          "lead": "Majka."
+        },
+        {
+          "t": "„Evo je. Vraćam je.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Mrva se gura pod majčinu bradu i zaprede, mala prvi put posle mnogo meseci. Majka ne gleda u tebe. Zatim ipak pogleda, i ti spustiš oči.",
+          "lead": "Dve njuške."
+        },
+        {
+          "t": "Vraćaš se sam, niz trag koji mećava već briše. Druga mećava počinje kad stigneš do kapije. Na trgu Koviljka sedi i pravi se da ne čeka.",
+          "tf": "Vraćaš se sama, niz trag koji mećava već briše. Druga mećava počinje kad stigneš do kapije. Na trgu Koviljka sedi i pravi se da ne čeka.",
+          "lead": "Povratak."
+        },
+        {
+          "t": "„Gde mi je ogrtač?“",
+          "lead": "Koviljka pita.",
+          "who": "Koviljka"
+        },
+        {
+          "t": "„Gore je. Kod nje.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        }
+      ],
+      "next": "kraj_c2"
+    },
+    "kraj_c2": {
+      "chapter": "c5",
+      "img": "jarak",
+      "paragraphs": [
+        {
+          "t": "Proleće. Posle kiše nosiš dasku za Koviljkinu ogradu i staješ kraj istog jarka. Voda je smeđa, trava plavičasta, a u njoj nema ničega.",
+          "lead": "Proleće u jarku."
+        },
+        {
+          "t": "„Nema ničega. Znam.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti",
+          "if": {
+            "pick": "s1_kapa"
+          }
+        },
+        {
+          "t": "Kapa visi kraj vrata, i niko u nju ne gura šapu. Ti je ipak ne nosiš.",
+          "lead": "Stara navika.",
+          "if": {
+            "pick": "s1_kapa"
+          }
+        },
+        {
+          "t": "„Nema ničega. Znam.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti",
+          "if": {
+            "pick": "s1_dzemper"
+          }
+        },
+        {
+          "t": "Džemper sa dlakama ne pereš. Stoji na stolici kraj peći, a rukav mu je još izvučen.",
+          "lead": "Stara navika.",
+          "if": {
+            "pick": "s1_dzemper"
+          }
+        },
+        {
+          "t": "„Nema ničega. Znam.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti",
+          "if": {
+            "pick": "s1_kanta"
+          }
+        },
+        {
+          "t": "Kanta stoji na svom mestu, sa starim krpama. Alat držiš u drugoj.",
+          "lead": "Stara navika.",
+          "if": {
+            "pick": "s1_kanta"
+          }
+        },
+        {
+          "t": "„Jesi li merio, Relja?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Poslednja crta na dovratku je iznad vrata. Nisam je obrisao. Može da se vrati da se izmeri.“",
+          "lead": "Relja sa crtežom.",
+          "who": "Relja"
+        },
+        {
+          "t": "„A ti, Vido?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "„Napisala sam stranu i ostavila je kod sebe. Neka čeka, kao i mi.“",
+          "lead": "Vida o strani.",
+          "who": "Vida"
+        },
+        {
+          "t": "„A sir, Koviljka?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti",
+          "if": {
+            "pick": "s2_sir"
+          }
+        },
+        {
+          "t": "„Sir se suši na prozoru. Ne za nju. Ako prođe, neka prođe.“",
+          "lead": "Koviljka o siru.",
+          "who": "Koviljka",
+          "if": {
+            "pick": "s2_sir"
+          }
+        },
+        {
+          "t": "„A tanjirić, Koviljka?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti",
+          "if": {
+            "pick": "s2_mleko"
+          }
+        },
+        {
+          "t": "„Dublju posudu držim na pragu. Praznu. Da se zna gde stoji.“",
+          "lead": "Koviljka o mleku.",
+          "who": "Koviljka",
+          "if": {
+            "pick": "s2_mleko"
+          }
+        },
+        {
+          "t": "„A pasulj, Koviljka?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti",
+          "if": {
+            "pick": "s2_pasulj"
+          }
+        },
+        {
+          "t": "„Kuvaj onaj pasulj. Za svaki slučaj, samo veći lonac.“",
+          "lead": "Koviljka o pasulju.",
+          "who": "Koviljka",
+          "if": {
+            "pick": "s2_pasulj"
+          }
+        },
+        {
+          "t": "Na putu nalaziš otiske širine tanjira. Za njima idu veći, širine korita. Vode od planine do jarka, pa do trga, i staju kraj klupa.",
+          "lead": "Otisci u blatu."
+        },
+        {
+          "t": "„Ovo nisu kokošji tragovi.“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Kad stigneš na trg, obe klupe su prazne, ali se među njima vidi širok krug tople, ugažene zemlje. Kokoške su tihe, a čaše u selu tiho zuje.",
+          "lead": "Na trgu."
+        },
+        {
+          "t": "„Mrvo?“",
+          "lead": "Šta kažeš.",
+          "who": "Ti"
+        },
+        {
+          "t": "Iz gornjeg šumarka dolazi predenje, a potom drugo, dublje. Relja već sedi na klupi i otvara svesku, a Gvozden zaspi pre nego što stigne da je zatraži.",
+          "lead": "Odgovor."
+        }
+      ],
+      "end": "c"
+    }
+  },
+  "images": {
+    "cover": {
+      "src": "img/nije-mace/cover.webp",
+      "alt": "Trg sa dve klupe i ogromna mačka, viđena s leđa, koja sedi između njih",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "sun",
+          "x": 30,
+          "y": 18,
+          "r": 6,
+          "color": "fxSun"
+        },
+        {
+          "type": "glow",
+          "x": 50,
+          "y": 42,
+          "r": 7,
+          "color": "fxGreen",
+          "flicker": 0.15
+        },
+        {
+          "type": "dust",
+          "density": 0.25,
+          "color": "fxSun"
+        }
+      ]
+    },
+    "jarak": {
+      "src": "img/nije-mace/jarak.webp",
+      "alt": "Jarak pun vode pored planinskog puta posle prolećne kiše",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "sun",
+          "x": 62,
+          "y": 17,
+          "r": 5,
+          "color": "fxSun",
+          "rays": true
+        },
+        {
+          "type": "water",
+          "x": 25,
+          "y": 56,
+          "w": 50,
+          "h": 22,
+          "ripple": 0.3,
+          "glints": 8
+        }
+      ]
+    },
+    "kuhinja": {
+      "src": "img/nije-mace/kuhinja.webp",
+      "alt": "Mala seoska kuhinja sa zapaljenom peći",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "fire",
+          "x": 42,
+          "y": 45,
+          "r": 5,
+          "w": 7,
+          "h": 8,
+          "color": "fxWarm"
+        },
+        {
+          "type": "smoke",
+          "x": 58,
+          "y": 30,
+          "w": 4
+        }
+      ]
+    },
+    "trg": {
+      "src": "img/nije-mace/trg.webp",
+      "alt": "Trg u leto: mačka velika kao ovčarski pas leži preko klupa",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "sun",
+          "x": 66,
+          "y": 14,
+          "r": 6,
+          "color": "fxSun"
+        },
+        {
+          "type": "dust",
+          "density": 0.3,
+          "color": "fxSun"
+        }
+      ]
+    },
+    "kokosinjac": {
+      "src": "img/nije-mace/kokosinjac.webp",
+      "alt": "Kokošinjac iz koga viri zadnji deo mačke velike kao pas",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "sun",
+          "x": 33,
+          "y": 18,
+          "r": 5,
+          "color": "fxSun"
+        },
+        {
+          "type": "dust",
+          "density": 0.25,
+          "color": "fxSun"
+        }
+      ]
+    },
+    "skola": {
+      "src": "img/nije-mace/skola.webp",
+      "alt": "Učionica sa crtama olovkom na dovratku",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 62,
+          "y": 30,
+          "r": 9,
+          "color": "fxCold",
+          "flicker": 0.05
+        },
+        {
+          "type": "dust",
+          "density": 0.3
+        }
+      ]
+    },
+    "ambar": {
+      "src": "img/nije-mace/ambar.webp",
+      "alt": "Stari ambar na bregu iznad sela, sa rupom u krovu",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "sun",
+          "x": 30,
+          "y": 20,
+          "r": 6,
+          "color": "fxSun",
+          "rays": true
+        },
+        {
+          "type": "dust",
+          "density": 0.25,
+          "color": "fxSun"
+        }
+      ]
+    },
+    "sneg": {
+      "src": "img/nije-mace/sneg.webp",
+      "alt": "Selo u prvom snegu u sumrak, ogromna mačka leži između dve klupe",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 31,
+          "y": 38,
+          "r": 3,
+          "color": "fxWarm",
+          "flicker": 0.2
+        },
+        {
+          "type": "glow",
+          "x": 69,
+          "y": 36,
+          "r": 3,
+          "color": "fxWarm",
+          "flicker": 0.2
+        },
+        {
+          "type": "glow",
+          "x": 50,
+          "y": 46,
+          "r": 6,
+          "color": "fxGreen",
+          "flicker": 0.15
+        },
+        {
+          "type": "snow",
+          "density": 0.45
+        }
+      ]
+    },
+    "planina": {
+      "src": "img/nije-mace/planina.webp",
+      "alt": "Planinska staza u dubokom snegu pod bledim kolutom na nebu",
+      "kind": "place",
+      "fx": [
+        {
+          "type": "glow",
+          "x": 50,
+          "y": 16,
+          "r": 9,
+          "color": "fxCold",
+          "flicker": 0.05
+        },
+        {
+          "type": "snow",
+          "density": 0.6
+        }
+      ]
+    },
+    "koviljka": {
+      "src": "img/nije-mace/koviljka.webp",
+      "alt": "Koviljka, komšinica sa kokoškama",
+      "kind": "portrait"
+    },
+    "bosko": {
+      "src": "img/nije-mace/bosko.webp",
+      "alt": "Boško, seoski poštar",
+      "kind": "portrait"
+    },
+    "relja": {
+      "src": "img/nije-mace/relja.webp",
+      "alt": "Relja, dečak sa olovkom",
+      "kind": "portrait"
+    },
+    "gvozden": {
+      "src": "img/nije-mace/gvozden.webp",
+      "alt": "Gvozden, predsednik seoskog veća",
+      "kind": "portrait"
+    },
+    "vida": {
+      "src": "img/nije-mace/vida.webp",
+      "alt": "Vida iz Muzeja",
+      "kind": "portrait"
+    },
+    "citalac-m": {
+      "src": "img/nije-mace/citalac-m.webp",
+      "alt": "Čovek koji krpi krovove",
+      "kind": "portrait"
+    },
+    "citalac-z": {
+      "src": "img/nije-mace/citalac-z.webp",
+      "alt": "Žena koja krpi krovove",
+      "kind": "portrait"
+    }
+  },
+  "characters": {
+    "Koviljka": {
+      "img": "koviljka"
+    },
+    "Boško": {
+      "img": "bosko"
+    },
+    "Relja": {
+      "img": "relja"
+    },
+    "Gvozden": {
+      "img": "gvozden"
+    },
+    "Vida": {
+      "img": "vida"
+    },
+    "__reader__": {
+      "who": "Ti",
+      "imgM": "citalac-m",
+      "imgF": "citalac-z"
+    }
+  }
+}

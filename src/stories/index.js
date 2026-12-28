@@ -185,6 +185,19 @@ export const stories = [
       load: () => import("./jedra-vise-obale/story.en.json"),
     },
   },
+  {
+    slug: "nije-mace",
+    path: { sr: "nije-mace" },
+    title: "Nije mače",
+    tagline: "U selu sa dve klupe raste mače koje ne stoji ni u jednoj knjizi.",
+    genre: "Naučna fantastika",
+    minutes: 20,
+    cover: "img/nije-mace/cover.webp",
+    coverAlt: "Trg sa dve klupe i ogromna mačka, viđena s leđa, koja sedi između njih",
+    status: "ready",
+    load: () => import("./nije-mace/story.json"),
+
+  },
   // Rezervisana mesta (tamna i svetla tema). Za brisanje: ukloni unos ovde i temu u themes.js.
 ];
 
