@@ -189,7 +189,7 @@ export const stories = [
     slug: "nije-mace",
     path: { sr: "nije-mace" },
     title: "Nije mače",
-    tagline: "U selu sa dve klupe raste mače koje ne stoji ni u jednoj knjizi.",
+    tagline: "Mače iz jarka raste i raste, a do zime više ne može da prođe kroz vrata.",
     genre: "Naučna fantastika",
     minutes: 20,
     cover: "img/nije-mace/cover.webp",
@@ -200,7 +200,7 @@ export const stories = [
       path: "not-a-kitten",
       title: "Not a Kitten",
       tagline:
-        "In a village with two benches, a kitten is growing that is not in any book.",
+        "A kitten from a ditch keeps growing, and by winter it no longer fits through the door.",
       genre: "Science fiction",
       coverAlt: "A square with two benches and a huge cat, seen from behind, sitting between them",
       load: () => import("./nije-mace/story.en.json"),
